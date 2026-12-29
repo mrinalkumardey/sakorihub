@@ -13,6 +13,11 @@ import {
 } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import {
+  CLOSED_RAIL,
+  DEADLINE_TONES,
+  categoryAccent,
+} from "@/lib/job-styles";
+import {
   buildShareText,
   categoryLabel,
   formatDate,
@@ -22,13 +27,12 @@ import {
   t,
   type Lang,
 } from "@/lib/i18n";
+import { getJobPath } from "@/lib/slug";
 import {
   getJobDeadline,
   initialsOf,
   isLastDatePending,
-  type DeadlineState,
   type Job,
-  type JobCategory,
 } from "@/types/job";
 
 interface JobCardProps {
@@ -40,51 +44,6 @@ interface JobCardProps {
   onToggleSave: (id: string) => void;
   onOpen: (id: string) => void;
 }
-
-/** Emerald when there is time, amber at <= 5 days, red on the last day. */
-const DEADLINE_STYLES: Record<DeadlineState, string> = {
-  open: "border-emerald-200 bg-emerald-50 text-emerald-700",
-  soon: "border-amber-300 bg-amber-50 text-amber-800",
-  today: "border-red-300 bg-red-50 text-red-700",
-  closed: "border-slate-300 bg-slate-100 text-slate-600",
-  pending: "border-slate-300 bg-slate-50 text-slate-700",
-};
-
-/**
- * Category accents so the grid is scannable at a glance: the 4px left edge,
- * the monogram square (soft tint + ring) and the category pill all share the
- * same tone. Closed cards swap the left edge for a muted slate one.
- */
-const CATEGORY_ACCENTS: Record<
-  JobCategory,
-  { badge: string; monogram: string; left: string }
-> = {
-  "Assam Govt": {
-    badge: "border-emerald-200 bg-emerald-50 text-emerald-800",
-    monogram:
-      "border-emerald-200 bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100",
-    left: "border-l-emerald-500 hover:border-l-emerald-600",
-  },
-  "Central / PSU": {
-    badge: "border-indigo-200 bg-indigo-50 text-indigo-800",
-    monogram:
-      "border-indigo-200 bg-indigo-50 text-indigo-700 ring-1 ring-indigo-100",
-    left: "border-l-indigo-500 hover:border-l-indigo-600",
-  },
-  "Private & Banking": {
-    badge: "border-teal-200 bg-teal-50 text-teal-800",
-    monogram: "border-teal-200 bg-teal-50 text-teal-700 ring-1 ring-teal-100",
-    left: "border-l-teal-500 hover:border-l-teal-600",
-  },
-  "Walk-in": {
-    badge: "border-amber-200 bg-amber-50 text-amber-800",
-    monogram: "border-amber-200 bg-amber-50 text-amber-700 ring-1 ring-amber-100",
-    left: "border-l-amber-500 hover:border-l-amber-600",
-  },
-};
-
-/** Expired posts get a muted slate edge so they read differently from open ones. */
-const CLOSED_LEFT = "border-l-slate-300";
 
 /** Shared card shell: white surface, crisp 1px edge, 4px category rail on the left. */
 const CARD_SURFACE =
@@ -101,8 +60,8 @@ export default function JobCard({
 }: JobCardProps) {
   const deadline = getJobDeadline(job, todayIso);
   const pendingDate = isLastDatePending(job);
-  const accent = CATEGORY_ACCENTS[job.category] ?? CATEGORY_ACCENTS["Assam Govt"];
-  const leftRail = deadline.state === "closed" ? CLOSED_LEFT : accent.left;
+  const accent = categoryAccent(job.category);
+  const leftRail = deadline.state === "closed" ? CLOSED_RAIL : accent.left;
   const title = pickText(lang, job.title_en, job.title_as);
   const organization = localizeField(job.organization, lang);
   const remuneration = localizeField(job.remuneration, lang);
@@ -139,16 +98,29 @@ export default function JobCard({
 
         <div className="min-w-0 flex-1">
           <h3 className="text-pretty text-[15px] font-bold leading-snug tracking-tight text-ink sm:text-base">
-            <button
-              type="button"
+            {/* A real link to the job's own page so crawlers and "open in new
+                tab" see a stable URL; a plain click still opens the drawer. */}
+            <a
+              href={getJobPath(job)}
               onClick={(event) => {
                 event.stopPropagation();
+                // Ctrl/Cmd/Shift/middle click: let the browser open the page.
+                if (
+                  event.metaKey ||
+                  event.ctrlKey ||
+                  event.shiftKey ||
+                  event.altKey ||
+                  event.button !== 0
+                ) {
+                  return;
+                }
+                event.preventDefault();
                 onOpen(job.id);
               }}
               className="rounded-md text-left transition-colors duration-200 group-hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40"
             >
               {title}
-            </button>
+            </a>
           </h3>
           <p className="mt-1 flex items-center gap-1.5 text-[12.5px] text-ink-soft sm:text-[13px]">
             <Building2 size={13} aria-hidden className="shrink-0 text-slate-400" />
@@ -244,7 +216,7 @@ export default function JobCard({
         <span
           suppressHydrationWarning
           className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-bold leading-tight ${
-            DEADLINE_STYLES[deadline.state]
+            DEADLINE_TONES[deadline.state]
           }`}
         >
           <Clock size={12} strokeWidth={2.4} aria-hidden />

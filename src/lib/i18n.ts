@@ -1,4 +1,5 @@
-import { isPendingLink } from "@/types/job";
+import { getJobUrl } from "@/lib/slug";
+import { isLastDatePending } from "@/types/job";
 import type { DeadlineState, Job, JobCategory } from "@/types/job";
 
 export type Lang = "en" | "as";
@@ -101,13 +102,20 @@ const enStrings = {
   drawerResizeCta: "Crop to the exact portal size on Pixara",
   linkPendingNote: "Link will be updated soon.",
   drawerLastDatePendingNote: "Check official notification for exact last date.",
+  drawerOpenFullPage: "Open full page",
 
-  // WhatsApp share message
+  // Job detail page (/jobs/[slug])
+  jobPageBreadcrumbAria: "Breadcrumb",
+  jobPageHome: "Home",
+  jobPageOrganization: "Organisation",
+  jobPageCategory: "Category",
+  jobPageLocation: "Location / District",
+  jobPageRelated: "Related active openings",
+  jobPageRelatedViewAll: "View all openings",
+
+  // WhatsApp share message — always links to the job's own page.
   shareTemplate:
     "{title} at {organization}\n📍 {location} · {vacancies}\n🗓 Last date: {date}\n🔗 {url}\nvia SakoriHub — sakorihub.com",
-  // Used when the apply link is still the placeholder, so we don't share a dead "apply" URL.
-  shareTemplateNoLink:
-    "{title} at {organization}\n📍 {location} · {vacancies}\n🗓 Last date: {date}\nvia SakoriHub — sakorihub.com",
 
   // Empty states
   emptyTitle: "No openings match your filters",
@@ -316,12 +324,20 @@ const asStrings: Record<TranslationKey, string> = {
   drawerResizeCta: "প'ৰ্টেলৰ নিখুঁত মাপত Pixara ত কাটক",
   linkPendingNote: "লিংকটো শীঘ্ৰেই আপডেট কৰা হ'ব।",
   drawerLastDatePendingNote: "সঠিক অন্তিম তাৰিখৰ বাবে চৰকাৰী জাননী চাওক।",
+  drawerOpenFullPage: "সম্পূৰ্ণ পৃষ্ঠা চাওক",
 
-  // হোৱাটছএপ বাৰ্তা
+  // পদৰ বিতং পৃষ্ঠা (/jobs/[slug])
+  jobPageBreadcrumbAria: "ব্ৰেডক্ৰাম্ব",
+  jobPageHome: "হোম",
+  jobPageOrganization: "প্ৰতিষ্ঠান",
+  jobPageCategory: "শ্ৰেণী",
+  jobPageLocation: "স্থান / জিলা",
+  jobPageRelated: "সম্পৰ্কিত সক্ৰিয় পদ",
+  jobPageRelatedViewAll: "সকলো পদ চাওক",
+
+  // হোৱাটছএপ বাৰ্তা — সদায় পদটোৰ নিজৰ পৃষ্ঠালৈ লিংক থাকে।
   shareTemplate:
     "{title} — {organization}\n📍 {location} · {vacancies}\n🗓 শেষ তাৰিখ: {date}\n🔗 {url}\nSakoriHub (sakorihub.com) ৰ পৰা",
-  shareTemplateNoLink:
-    "{title} — {organization}\n📍 {location} · {vacancies}\n🗓 শেষ তাৰিখ: {date}\nSakoriHub (sakorihub.com) ৰ পৰা",
 
   // খালী অৱস্থা
   emptyTitle: "আপোনাৰ ফিল্টাৰ অনুসৰি কোনো পদ পোৱা নগ'ল",
@@ -616,23 +632,25 @@ export function categoryLabel(lang: Lang, category: JobCategory): string {
   return t(lang, CATEGORY_LABEL_KEYS[category] ?? "filterAll");
 }
 
-/** Pre-formatted WhatsApp message for a single opening. */
+/**
+ * Pre-formatted WhatsApp message for a single opening.
+ *
+ * The link always points at the job's own page (`https://sakorihub.com/jobs/<slug>`),
+ * never at the homepage root, so recipients land straight on the details — and
+ * link previews pick up the job's title, organisation and deadline.
+ */
 export function buildShareText(job: Job, lang: Lang): string {
   const fields = {
     title: pickText(lang, job.title_en, job.title_as),
     organization: localizeField(job.organization, lang),
     location: localizeField(job.location, lang),
     vacancies: localizeField(job.vacancies, lang),
-    date: formatDate(job.last_date, lang),
+    // A pending last date is a placeholder window — never share it as a real date.
+    date: isLastDatePending(job)
+      ? t(lang, "deadlinePending")
+      : formatDate(job.last_date, lang),
+    url: getJobUrl(job),
   };
 
-  // A pending placeholder is not worth sharing as an "apply" link.
-  if (isPendingLink(job.official_apply_url)) {
-    return t(lang, "shareTemplateNoLink", fields);
-  }
-
-  return t(lang, "shareTemplate", {
-    ...fields,
-    url: job.official_apply_url,
-  });
+  return t(lang, "shareTemplate", fields);
 }

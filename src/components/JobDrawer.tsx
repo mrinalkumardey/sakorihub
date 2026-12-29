@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowUpRight,
@@ -22,6 +23,7 @@ import {
   X,
 } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
+import { getJobPath } from "@/lib/slug";
 import {
   LANG_OPTIONS,
   buildShareText,
@@ -279,6 +281,15 @@ function DrawerPanel({
                 date: formatDate(job.posted_at, lang),
               })}
             </p>
+            {/* Shareable, indexable page for this opening — the drawer stays the
+                quick view, the dedicated page is the permanent destination. */}
+            <Link
+              href={getJobPath(job)}
+              className="mt-1.5 inline-flex items-center gap-1 rounded text-[11.5px] font-semibold text-brand transition-colors duration-200 hover:text-brand-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40"
+            >
+              {t(lang, "drawerOpenFullPage")}
+              <ArrowUpRight size={12} strokeWidth={2.4} aria-hidden />
+            </Link>
           </div>
 
           <button

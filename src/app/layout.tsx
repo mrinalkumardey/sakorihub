@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sakorihub.com"),
   title: {
     default: "SakoriHub — Assam & Northeast India Job Openings",
-    template: "%s · SakoriHub",
+    template: "%s | SakoriHub",
   },
   description:
     "Daily government, private, walk-in and PSU job openings for Assam and Northeast India. Every listing links straight to the official notification — no login, no ads.",
