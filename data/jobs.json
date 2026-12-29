@@ -53,8 +53,8 @@
     "qualification_level": "Diploma",
     "qualification_text_en": "Candidates must have a 3-year B.Sc (Maths, Physics, Chemistry) or a 3-year Diploma in Chemical/Instrumentation Engineering, or Class XII pass with a Domestic Data Entry Operator skill certificate for the DEO trade.",
     "qualification_text_as": "প্ৰাৰ্থীসকলৰ ৩ বছৰীয়া বি.এছ.চি (গণিত, পদাৰ্থ বিজ্ঞান, ৰসায়ন বিজ্ঞান) বা কেমিকেল/ইনষ্ট্ৰুমেণ্টেচন ইঞ্জিনিয়াৰিঙত ৩ বছৰীয়া ডিপ্লমা, অথবা ডি.ই.অ’. ট্ৰেডৰ বাবে দ্বাদশ শ্ৰেণী পাছ কৰি ডমেষ্টিক ডাটা এণ্ট্ৰি অপাৰেটৰ দক্ষতা প্ৰমাণপত্ৰ থাকিব লাগিব।",
-    "remuneration": "Stipend as per Apprentices Act, 1961/1973 and Corporation guidelines",
-    "age_limit": "18 – 24 years as on 30-11-2026 (relaxation as per govt norms)",
+    "remuneration": "Stipend as prescribed under the Apprentices Act, 1961/1973 and Corporation guidelines",
+    "age_limit": "18 – 24 years as on 30-11-2026 (relaxation: OBC 3 yrs, SC/ST 5 yrs, PwBD as per norms)",
     "application_fee": "No application fee",
     "start_date": "2026-12-01",
     "last_date": "2027-01-01",
@@ -80,7 +80,7 @@
       "পঞ্জীয়নৰ পিছত ডেশবৰ্ডৰ পৰা আই.অ’.চি.এল.ৰ বিজ্ঞাপনত আবেদন কৰি অনলাইন ফৰ্ম পূৰণ কৰক।",
       "প্ৰয়োজনীয় নথি-পত্ৰ আপলোড কৰি ফৰ্ম জমা দিয়ক আৰু ভৱিষ্যতৰ বাবে এটা প্ৰিন্টআউট ৰাখক।"
     ],
-    "official_apply_url": "https://iocl.com",
+    "official_apply_url": "https://www.apprenticeshipindia.gov.in/candidate-login",
     "official_pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/194d6fe63e0b4cf89eb9dd3e44219140.pdf",
     "posted_at": "2026-12-28",
     "source": "auto"
@@ -139,8 +139,8 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Candidates need a Bachelor's degree in any discipline with at least 60% marks (55% for SC/ST/PwBD) or a postgraduate degree/MBA/PGDM with 55% marks, while Specialist, Rajbhasha and Protocol & Security posts require the prescribed discipline-wise qualification.",
     "qualification_text_as": "প্ৰাৰ্থীৰ যিকোনো বিষয়ত স্নাতক ডিগ্ৰীত অন্তত ৬০% নম্বৰ (SC/ST/PwBDৰ বাবে ৫৫%) বা স্নাতকোত্তৰ/MBA/PGDMত ৫৫% নম্বৰ থাকিব লাগিব, আনহাতে বিশেষজ্ঞ, ৰাজভাষা আৰু প্ৰটোকল এণ্ড চিকিউৰিটি পদৰ বাবে নিৰ্ধাৰিত বিষয়ভিত্তিক যোগ্যতা প্ৰয়োজন।",
-    "remuneration": "₹62,500 – ₹1,26,100 (starting basic ₹62,500; initial gross approx. ₹1,33,730 per month)",
-    "age_limit": "21 – 30 years for RDBS & Rajbhasha; 25 – 40 years for Protocol & Security Service (as on 01-12-2026; relaxation as per govt norms)",
+    "remuneration": "₹62,500 – ₹1,26,100 (starting basic ₹62,500; gross approx. ₹1,33,730)",
+    "age_limit": "21 – 30 years for RDBS/Rajbhasha; 25 – 40 years for Protocol & Security Service (as on 01-12-2026; relaxation as per govt norms)",
     "application_fee": "₹850 (General/OBC) / ₹150 intimation charges (SC/ST/PwBD), GST extra",
     "start_date": "2026-12-23",
     "last_date": "2027-01-11",
@@ -169,6 +169,49 @@
     "official_apply_url": "https://ibpsreg.ibps.in/nabrdamdec26/",
     "official_pdf_url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf",
     "posted_at": "2026-12-28",
+    "source": "auto"
+  },
+  {
+    "id": "administrative-officer-scale-i",
+    "title_en": "Administrative Officer (Scale-I)",
+    "title_as": "প্ৰশাসনিক বিষয়া (স্কেল-১)",
+    "organization": "The Oriental Insurance Company Limited (OICL)",
+    "category": "Central / PSU",
+    "vacancies": "596 Posts",
+    "location": "All India",
+    "qualification_level": "Graduate",
+    "qualification_text_en": "Graduate or Postgraduate degree in any discipline (60% for General/OBC/EWS, 55% for SC/ST) for Generalist; specialist posts require B.Com/MBA/CA/CMA, Maths/Statistics/Actuarial, B.E./B.Tech/MCA, Law, or MBBS/BDS as prescribed.",
+    "qualification_text_as": "সাধাৰণ শাখাৰ বাবে যিকোনো বিষয়ত স্নাতক বা স্নাতকোত্তৰ ডিগ্ৰী (সাধাৰণ/OBC/EWS ৬০%, SC/ST ৫৫%); বিশেষজ্ঞ পদৰ বাবে নিৰ্ধাৰিত অনুসৰি B.Com/MBA/CA/CMA, গণিত/পৰিসংখ্যা/এক্টুৱেৰিয়েল, B.E./B.Tech/MCA, আইন বা MBBS/BDS ডিগ্ৰী।",
+    "remuneration": "₹50,925 – ₹96,765 (Basic ₹50,925; approx. gross ₹85,000)",
+    "age_limit": "21 – 30 years (SC/ST 5 yrs, OBC 3 yrs, PwBD 10 yrs relaxation)",
+    "application_fee": "₹1,000 (General/OBC/EWS) / ₹250 (SC/ST/PwBD)",
+    "start_date": "2026-12-29",
+    "last_date": "2027-01-12",
+    "selection_process_en": "Preliminary Examination (Phase-I) + Main Examination (Phase-II) + Interview",
+    "selection_process_as": "প্ৰাৰম্ভিক পৰীক্ষা (পৰ্যায়-১) + মূল পৰীক্ষা (পৰ্যায়-২) + সাক্ষাৎকাৰ",
+    "summary_en": [
+      "OICL invites online applications for 596 Administrative Officer (Scale-I) posts.",
+      "200 Generalist and 396 Specialist vacancies are open under open-market recruitment.",
+      "Online application starts 29 December 2026 and closes 12 January 2027."
+    ],
+    "summary_as": [
+      "OICL-এ ৫৯৬টা প্ৰশাসনিক বিষয়া (স্কেল-১) পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে।",
+      "মুক্ত বজাৰ নিযুক্তিৰ অধীনত ২০০টা সাধাৰণ আৰু ৩৯৬টা বিশেষজ্ঞ পদ খালী আছে।",
+      "অনলাইন আবেদন ২৯ ডিচেম্বৰ ২০২৬ৰ পৰা আৰম্ভ হৈ ১২ জানুৱাৰী ২০২৭ত বন্ধ হ'ব।"
+    ],
+    "how_to_apply_en": [
+      "Visit the IBPS registration portal and complete One-Time Registration.",
+      "Login, fill the online application form and upload required documents.",
+      "Pay the application fee, submit the form and print the application."
+    ],
+    "how_to_apply_as": [
+      "IBPS পঞ্জীয়ন পৰ্টেলত গৈ One-Time Registration সম্পূৰ্ণ কৰক।",
+      "লগইন কৰি অনলাইন আবেদন পত্ৰ পূৰণ কৰক আৰু প্ৰয়োজনীয় নথিপত্ৰ আপলোড কৰক।",
+      "আবেদন মাচুল পৰিশোধ কৰি ফৰ্ম জমা দিয়ক আৰু আবেদনৰ প্ৰিন্ট আউট লওক।"
+    ],
+    "official_apply_url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+    "official_pdf_url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
+    "posted_at": "2026-12-29",
     "source": "auto"
   },
   {
@@ -212,6 +255,49 @@
     "official_apply_url": "https://sakorihub.com",
     "official_pdf_url": "https://sakorihub.com",
     "posted_at": "2026-12-28",
+    "source": "auto"
+  },
+  {
+    "id": "warrant-officer-rifleman-havildar",
+    "title_en": "Warrant Officer, Rifleman & Havildar",
+    "title_as": "ৱাৰেণ্ট অফিচাৰ, ৰাইফলমেন আৰু হাৱিলদাৰ",
+    "organization": "Assam Rifles",
+    "category": "Central / PSU",
+    "vacancies": "354 Posts",
+    "location": "Shillong",
+    "qualification_level": "HS (10+2)",
+    "qualification_text_en": "10th/10+2 pass with ITI or Diploma in the relevant trade as specified post-wise in the notification.",
+    "qualification_text_as": "বিজ্ঞপ্তিত উল্লেখ কৰা মতে প্ৰাসংগিক ট্ৰেডত আইটিআই বা ডিপ্লমাসহ ১০ম/১০+২ উত্তীৰ্ণ।",
+    "remuneration": "Pay scale and allowances as admissible to Assam Rifles personnel",
+    "age_limit": "18 – 23 years (18 – 25 years for Draughtsman, OT Technician & Physiotherapist); relaxation as per govt norms",
+    "application_fee": "₹100 (Group C) / No fee for SC, ST & Ex-Servicemen",
+    "start_date": "2026-12-29",
+    "last_date": "2027-01-18",
+    "selection_process_en": "Physical Standard Test, Physical Efficiency Test, Trade Test and Written Test",
+    "selection_process_as": "শাৰীৰিক মানদণ্ড পৰীক্ষা, শাৰীৰিক দক্ষতা পৰীক্ষা, ট্ৰেড টেষ্ট আৰু লিখিত পৰীক্ষা",
+    "summary_en": [
+      "Assam Rifles invites online applications for 354 Warrant Officer, Rifleman and Havildar posts.",
+      "Eligibility: 10th/10+2 with ITI or Diploma in the relevant trade; age 18–23/25 years.",
+      "Application fee ₹100 for Group C; no fee for SC, ST and Ex-Servicemen candidates."
+    ],
+    "summary_as": [
+      "অসম ৰাইফলছে ৱাৰেণ্ট অফিচাৰ, ৰাইফলমেন আৰু হাৱিলদাৰৰ ৩৫৪টা খালী পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে।",
+      "যোগ্যতা: প্ৰাসংগিক ট্ৰেডত আইটিআই বা ডিপ্লমাসহ ১০ম/১০+২; বয়স ১৮–২৩/২৫ বছৰ।",
+      "গ্ৰুপ চি পদৰ বাবে আবেদন মাচুল ১০০ টকা; SC, ST আৰু প্ৰাক্তন সৈনিকৰ বাবে মাচুল নাই।"
+    ],
+    "how_to_apply_en": [
+      "Visit the official Assam Rifles recruitment portal and click New Registration.",
+      "Login, fill personal and educational details, upload documents and pay the fee.",
+      "Submit the form and take a printout of the application."
+    ],
+    "how_to_apply_as": [
+      "অসম ৰাইফলছৰ চৰকাৰী নিযুক্তি পৰ্টেলত গৈ New Registration ক্লিক কৰক।",
+      "লগইন কৰি ব্যক্তিগত আৰু শিক্ষাগত তথ্য পূৰণ কৰক, নথিপত্ৰ আপলোড কৰি মাচুল জমা দিয়ক।",
+      "ফৰ্মখন জমা দি আবেদনৰ প্ৰিন্ট আউট লৈ ৰাখক।"
+    ],
+    "official_apply_url": "https://assamrifles.mha.gov.in/onlineapp/Default.aspx",
+    "official_pdf_url": "https://drive.google.com/uc?export=download&id=13Y3C101MnfTXzkChULCpfxjgCymJ3I8k",
+    "posted_at": "2026-12-29",
     "source": "auto"
   },
   {
@@ -313,7 +399,7 @@
     "qualification_text_as": "অৰ্হতা অষ্টম শ্ৰেণী উত্তীৰ্ণৰ পৰা (আয়া, চৌকিদাৰ, হাউছকিপাৰ) স্নাতকোত্তৰ ডিগ্ৰীলৈকে (অফিচাৰ-ইন-চার্জ, মেনেজাৰ), বেছিভাগ পদৰ বাবে স্নাতক ডিগ্ৰী আৰু কম্পিউটাৰ জ্ঞান প্ৰয়োজন।",
     "remuneration": "₹7,944 – ₹33,100 per month (consolidated, post-wise)",
     "age_limit": "21 – 40 years as on 1 January 2026 (relaxation: OBC/MOBC 3 years, SC/ST 5 years, PwBD 10 years)",
-    "application_fee": "No application fee",
+    "application_fee": "As per notification",
     "start_date": "2026-12-26",
     "last_date": "2027-01-22",
     "selection_process_en": "Merit list based on qualifying examination marks + Computer Proficiency Test (20 marks, where prescribed) + Document Verification + Police Verification",
@@ -354,7 +440,7 @@
     "qualification_level": "Post Graduate",
     "qualification_text_en": "Post-wise qualification: PG for Officer-in-charge, Graduate/PG Diploma for Counsellor, HS (10+2) with computer diploma for Assistant cum DEO, HS for Housefather/Outreach Worker, GNM/ANM for Paramedical Staff, HS with Diploma in Fine Arts/Music or Physical Education/Yoga for teachers, and Class 8/10 pass for Cook, Helper and Housekeeper.",
     "qualification_text_as": "পদ অনুসৰি শিক্ষাগত যোগ্যতা: অফিচাৰ-ইন-চাৰ্জৰ বাবে স্নাতকোত্তৰ, কাউন্সেলৰৰ বাবে স্নাতক/পি জি ডিপ্লমা, সহায়ক সহ ডি ই অ'ৰ বাবে দ্বাদশ শ্ৰেণী পাছত কম্পিউটাৰ ডিপ্লমা, হাউচফাডাৰ/আউটৰিচ ৱৰ্কাৰৰ বাবে দ্বাদশ শ্ৰেণী, পেৰামেডিকেল কৰ্মীৰ বাবে জি এন এম/এ এন এম, শিক্ষকৰ বাবে দ্বাদশ শ্ৰেণীৰ সৈতে চাৰু-কৰ্ম/সংগীত বা শাৰীৰিক শিক্ষা/যোগৰ ডিপ্লমা, আৰু ৰান্ধনী, সহায়ক আৰু হাউচকিপাৰৰ বাবে অষ্টম/দশম শ্ৰেণী পাছ।",
-    "remuneration": "₹9,000 – ₹33,100 per month (post-wise consolidated salary)",
+    "remuneration": "₹9,000 – ₹33,100 per month (consolidated, post-wise)",
     "age_limit": "As per notification (verify in official PDF)",
     "application_fee": "No application fee",
     "start_date": "2026-12-24",
@@ -441,7 +527,7 @@
     "qualification_text_en": "Graduation in any discipline from a recognised university, completed on or before 30 November 2026, with ability to read, write and speak the regional language of the state applied for.",
     "qualification_text_as": "স্বীকৃত বিশ্ববিদ্যালয়ৰ পৰা যিকোনো বিষয়ত স্নাতক ডিগ্ৰী, ২০২৬ চনৰ ৩০ নৱেম্বৰৰ ভিতৰত সম্পন্ন হোৱা হ'ব লাগিব, আৰু আবেদন কৰা ৰাজ্যৰ আঞ্চলিক ভাষা পঢ়া, লিখা আৰু কোৱাৰ ক্ষমতা থাকিব লাগিব।",
     "remuneration": "₹36,290 – ₹1,00,865 (approx. ₹50,000 per month initial emoluments in metro city)",
-    "age_limit": "21 – 30 years as on 30 November 2026 (relaxation as per govt norms)",
+    "age_limit": "21 – 30 years as on 30 November 2026 (born between 30-11-1996 and 30-11-2005)",
     "application_fee": "₹1,000 + GST (General/OBC) / ₹250 + GST (SC/ST/PwBD/UIIC employees)",
     "start_date": "2026-12-26",
     "last_date": "2027-01-28",
@@ -527,7 +613,7 @@
     "qualification_level": "HSLC (10th)",
     "qualification_text_en": "Candidates must have passed Class 10 or hold an ITI/NAC certificate from NCVT in any trade.",
     "qualification_text_as": "প্ৰাৰ্থীসকলে দশম শ্ৰেণী পাছ কৰা অথবা NCVT ৰ পৰা যিকোনো ট্ৰেডত ITI/NAC প্ৰমাণপত্ৰ থকা হ'ব লাগিব।",
-    "remuneration": "Level 1 Pay Matrix ₹18,000 basic; estimated gross ₹32,607 – ₹36,941",
+    "remuneration": "₹18,000 basic pay (Level 1, 7th CPC) – estimated gross ₹32,607 – ₹36,941",
     "age_limit": "18 – 33 years as on 01.01.2027 (relaxation as per govt norms)",
     "application_fee": "₹500 (General/OBC/EWS) / ₹250 (SC/ST/Female/PwBD/Ex-Servicemen)",
     "start_date": "2027-01-05",
@@ -613,7 +699,7 @@
     "qualification_level": "Post Graduate",
     "qualification_text_en": "Ph.D. with a first-class preceding degree (M.Sc/M.Pharm/M.Tech or equivalent) in a relevant discipline and at least 5 years of teaching, research or industrial experience.",
     "qualification_text_as": "প্ৰাসংগিক বিষয়ত প্ৰথম শ্ৰেণীৰ পূৰ্বৱৰ্তী ডিগ্ৰী (এম.এছ.চি./এম.ফাৰ্ম./এম.টেক আদি) সহ পিএইচ.ডি. আৰু শিক্ষণ, গৱেষণা বা উদ্যোগত ন্যূনতম ৫ বছৰৰ অভিজ্ঞতা থাকিব লাগিব।",
-    "remuneration": "Level-12, Cell-1, Basic Pay ₹78,800 (7th CPC Pay Matrix)",
+    "remuneration": "₹78,800 (Level-12, Cell-1) + allowances",
     "age_limit": "Not exceeding 40 years (relaxation as per GoI norms)",
     "application_fee": "₹1,000 (UR/OBC/EWS) / Nil (SC/ST/PwBD)",
     "start_date": "2026-12-24",
