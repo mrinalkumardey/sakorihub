@@ -15,13 +15,13 @@ import {
   Image as ImageIcon,
   IndianRupee,
   ListChecks,
-  MessageCircle,
   ScrollText,
   UserCheck,
   Users,
   Wallet,
   X,
 } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import {
   LANG_OPTIONS,
   buildShareText,
@@ -515,7 +515,7 @@ function DrawerPanel({
             rel="noopener noreferrer"
             className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-xl border border-[#25D366]/45 bg-[#25D366]/10 px-3 py-2.5 text-center text-[12.5px] font-semibold leading-tight text-[#128C7E] transition-colors duration-200 hover:bg-[#25D366]/20 sm:min-h-12 sm:flex-none sm:px-6 sm:text-sm"
           >
-            <MessageCircle size={15} aria-hidden className="shrink-0" />
+            <WhatsAppIcon size={15} className="shrink-0" />
             {t(lang, "drawerShare")}
           </a>
         </div>

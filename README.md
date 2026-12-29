@@ -85,6 +85,18 @@ Append an object to `data/jobs.json` using the exact schema in `src/types/job.ts
   through `asFieldMap` in `src/lib/i18n.ts`. Unknown values pass through in English, so new listings never break
   the Assamese view — add a line there when you add a new district/pay band.
 
+Homepage listing rules:
+
+- **Open feed by default** — All / Assam Govt / Central / PSU / Private & Banking / Walk-in only ever show
+  openings whose `last_date` has not passed (pending-date entries count as open). Expired rows stay in
+  `data/jobs.json` for SEO and reference and are browsed through the **Closed** pill, where cards carry a muted
+  slate left rail and a “Closed” badge.
+- **Live Snapshot** (Active Jobs · Total Vacancies · Closing This Week) and the search placeholder counts are
+  computed from active openings only.
+- **Pagination** — 12 cards per page (`PAGE_SIZE`), with a “Load More Openings (X more)” button; any filter or
+  search change resets back to 12. Each card also has a one-tap WhatsApp share button that reuses
+  `buildShareText()` from `src/lib/i18n.ts`.
+
 ## Admin panel (`/admin`)
 
 `/admin` is password-gated by `ADMIN_PASSWORD`. Without a valid session cookie the page renders only the
@@ -137,8 +149,9 @@ python scraper/scraper.py --dry-run --no-llm  # fetch + heuristic preview, write
 python scraper/scraper.py --validate-only   # schema check (also used by CI)
 ```
 
-Flags: `--limit N` (posts per source), `--sites assamcareer.com,jobassam.in`, `--max-auto N`,
-`--stale-days N`, `--official-host oilindia.com` (repeatable), `--allow-source-fallback`, `--verbose`.
+Flags: `--limit N` (posts per source), `--sites assamcareer.com,jobassam.in`, `--max-auto N` (0 = no cap, the
+default), `--stale-days N` (0 = keep expired entries forever, the default), `--official-host oilindia.com`
+(repeatable), `--allow-source-fallback`, `--verbose`.
 
 Quality rules baked in:
 
@@ -146,8 +159,10 @@ Quality rules baked in:
   (the five sample rows have no `source`, so they count as manual).
 - **Dedupe** — identical normalised title, same closing date + organisation, or near-identical title + org.
   Titles whose numbers differ (`Grade III` vs `Grade IV`) stay separate; cross-site duplicates collapse to one.
-- **Freshness** — posts whose last date already passed are skipped, auto entries closed more than
-  `--stale-days` (default 21) are pruned, and the auto set is capped at `--max-auto` (default 40).
+- **Expired posts are kept forever** — a scrape never adds an already-closed post, but entries that close later
+  stay in `data/jobs.json` for good (SEO + applicant reference) and move to the homepage **Closed** tab on their
+  own. Pruning and capping are opt-in: `--stale-days N` drops auto entries closed more than N days ago,
+  `--max-auto N` caps the auto set. Manual rows are never touched by either.
 - **Missing last dates never drop a job** — when the article (and DeepSeek) give no usable last date the opening
   is still published: `last_date` becomes a placeholder window (today + 30 days) with `last_date_pending: true`.
   Cards then show a neutral “Date to be announced” badge instead of a countdown, and the drawer adds

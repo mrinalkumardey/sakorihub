@@ -9,7 +9,8 @@ them into data/jobs.json:
 
   * entries whose `source` is not "auto" are manual and never modified
   * duplicates (same title, same org + last date, similar title) are skipped
-  * auto entries closed more than --stale-days ago are pruned, capped by --max-auto
+  * expired entries are kept permanently (for SEO / applicant reference); the
+    opt-in --stale-days N and --max-auto N flags re-enable pruning / a cap
   * apply / notification links are taken from the article's own outbound links
     (any organisation's .gov.in/.nic.in/.org/.co.in/.in/.com portal, direct PDFs,
     Drive/Dropbox copies); aggregator, social and ad hosts are always rejected.
@@ -1312,6 +1313,9 @@ def merge_jobs(
 
     Anything that is not `source == "auto"` counts as manual: it is never
     edited, deduplicated against or pruned.
+
+    Expired entries are kept forever by default; `stale_days > 0` and
+    `max_auto > 0` are opt-in clean-up switches (CLI: --stale-days / --max-auto).
     """
     stats = MergeStats()
     manual = [job for job in existing if job.get("source") != "auto"]
@@ -1353,14 +1357,19 @@ def merge_jobs(
         auto.append(candidate)
         stats.added += 1
 
-    cutoff = today - timedelta(days=stale_days)
-    fresh: list[dict[str, Any]] = []
-    for job in auto:
-        last_iso = parse_iso_date(str(job.get("last_date") or ""))
-        if last_iso and date.fromisoformat(last_iso) < cutoff:
-            stats.pruned += 1
-            continue
-        fresh.append(job)
+    # Expired entries are kept permanently by default (stale_days <= 0), so the
+    # archive stays available for SEO and applicant reference. Passing
+    # --stale-days N re-enables pruning for a manual clean-up.
+    fresh: list[dict[str, Any]] = list(auto)
+    if stale_days > 0:
+        cutoff = today - timedelta(days=stale_days)
+        fresh = []
+        for job in auto:
+            last_iso = parse_iso_date(str(job.get("last_date") or ""))
+            if last_iso and date.fromisoformat(last_iso) < cutoff:
+                stats.pruned += 1
+                continue
+            fresh.append(job)
 
     fresh.sort(key=lambda job: (str(job.get("last_date") or "9999-12-31"), str(job.get("posted_at") or "")))
     if max_auto > 0 and len(fresh) > max_auto:
@@ -1459,8 +1468,8 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--no-llm", action="store_true", help="skip DeepSeek and use heuristic extraction")
     parser.add_argument("--allow-source-fallback", action="store_true", help="use the source article URL when no apply link is found (instead of the https://sakorihub.com placeholder)")
     parser.add_argument("--official-host", action="append", default=[], help="extra host treated as official (repeatable)")
-    parser.add_argument("--max-auto", type=int, default=40, help="max auto-scraped entries kept (default: 40)")
-    parser.add_argument("--stale-days", type=int, default=21, help="prune auto entries closed more than N days ago (default: 21)")
+    parser.add_argument("--max-auto", type=int, default=0, help="cap auto-scraped entries kept (0 = no cap, default)")
+    parser.add_argument("--stale-days", type=int, default=0, help="prune auto entries closed more than N days ago (0 = keep expired entries forever, default)")
     parser.add_argument("--validate-only", action="store_true", help="validate data/jobs.json and exit")
     parser.add_argument("--verbose", "-v", action="store_true", help="debug logging")
     return parser.parse_args(argv)

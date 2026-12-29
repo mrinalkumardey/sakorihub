@@ -11,7 +11,9 @@ import {
   Users,
   Wallet,
 } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import {
+  buildShareText,
   categoryLabel,
   formatDate,
   formatDeadlineLabel,
@@ -41,42 +43,52 @@ interface JobCardProps {
 
 /** Emerald when there is time, amber at <= 5 days, red on the last day. */
 const DEADLINE_STYLES: Record<DeadlineState, string> = {
-  open: "border-emerald-100 bg-emerald-50 text-brand",
-  soon: "border-amber-200 bg-amber-50 text-amber-700",
-  today: "border-red-200 bg-red-50 text-red-600",
-  closed: "border-slate-200 bg-slate-100 text-slate-500",
-  pending: "border-slate-200 bg-slate-50 text-slate-600",
+  open: "border-emerald-200 bg-emerald-50 text-emerald-700",
+  soon: "border-amber-300 bg-amber-50 text-amber-800",
+  today: "border-red-300 bg-red-50 text-red-700",
+  closed: "border-slate-300 bg-slate-100 text-slate-600",
+  pending: "border-slate-300 bg-slate-50 text-slate-700",
 };
 
 /**
- * Category accents so the 2-column grid is scannable at a glance: the monogram,
- * the category badge and the hover border all share the same soft tone.
+ * Category accents so the grid is scannable at a glance: the 4px left edge,
+ * the monogram square (soft tint + ring) and the category pill all share the
+ * same tone. Closed cards swap the left edge for a muted slate one.
  */
 const CATEGORY_ACCENTS: Record<
   JobCategory,
-  { badge: string; monogram: string; hover: string }
+  { badge: string; monogram: string; left: string }
 > = {
   "Assam Govt": {
-    badge: "border-emerald-200/70 bg-emerald-50 text-emerald-700",
-    monogram: "border-emerald-200/70 bg-emerald-50 text-emerald-700",
-    hover: "hover:border-emerald-300",
+    badge: "border-emerald-200 bg-emerald-50 text-emerald-800",
+    monogram:
+      "border-emerald-200 bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100",
+    left: "border-l-emerald-500 hover:border-l-emerald-600",
   },
   "Central / PSU": {
-    badge: "border-indigo-200/70 bg-indigo-50 text-indigo-700",
-    monogram: "border-indigo-200/70 bg-indigo-50 text-indigo-700",
-    hover: "hover:border-indigo-300",
+    badge: "border-indigo-200 bg-indigo-50 text-indigo-800",
+    monogram:
+      "border-indigo-200 bg-indigo-50 text-indigo-700 ring-1 ring-indigo-100",
+    left: "border-l-indigo-500 hover:border-l-indigo-600",
   },
   "Private & Banking": {
-    badge: "border-teal-200/70 bg-teal-50 text-teal-700",
-    monogram: "border-teal-200/70 bg-teal-50 text-teal-700",
-    hover: "hover:border-teal-300",
+    badge: "border-teal-200 bg-teal-50 text-teal-800",
+    monogram: "border-teal-200 bg-teal-50 text-teal-700 ring-1 ring-teal-100",
+    left: "border-l-teal-500 hover:border-l-teal-600",
   },
   "Walk-in": {
-    badge: "border-amber-200/70 bg-amber-50 text-amber-700",
-    monogram: "border-amber-200/70 bg-amber-50 text-amber-700",
-    hover: "hover:border-amber-300",
+    badge: "border-amber-200 bg-amber-50 text-amber-800",
+    monogram: "border-amber-200 bg-amber-50 text-amber-700 ring-1 ring-amber-100",
+    left: "border-l-amber-500 hover:border-l-amber-600",
   },
 };
+
+/** Expired posts get a muted slate edge so they read differently from open ones. */
+const CLOSED_LEFT = "border-l-slate-300";
+
+/** Shared card shell: white surface, crisp 1px edge, 4px category rail on the left. */
+const CARD_SURFACE =
+  "border-y border-r border-l-4 border-y-slate-200/80 border-r-slate-200/80";
 
 export default function JobCard({
   job,
@@ -90,9 +102,13 @@ export default function JobCard({
   const deadline = getJobDeadline(job, todayIso);
   const pendingDate = isLastDatePending(job);
   const accent = CATEGORY_ACCENTS[job.category] ?? CATEGORY_ACCENTS["Assam Govt"];
+  const leftRail = deadline.state === "closed" ? CLOSED_LEFT : accent.left;
   const title = pickText(lang, job.title_en, job.title_as);
   const organization = localizeField(job.organization, lang);
   const remuneration = localizeField(job.remuneration, lang);
+  const shareHref = `https://wa.me/?text=${encodeURIComponent(
+    buildShareText(job, lang),
+  )}`;
   const delay = Math.min(index, 6) * 0.04;
 
   return (
@@ -110,9 +126,9 @@ export default function JobCard({
         transition: { type: "spring", stiffness: 420, damping: 30 },
       }}
       onClick={() => onOpen(job.id)}
-      className={`group relative flex h-full cursor-pointer flex-col gap-3.5 rounded-2xl border border-line bg-white p-4 shadow-card transition-[box-shadow,border-color] duration-200 hover:shadow-lift sm:p-5 ${accent.hover}`}
+      className={`group relative flex h-full cursor-pointer flex-col gap-3.5 rounded-2xl ${CARD_SURFACE} bg-white p-4 shadow-[0_1px_3px_rgba(15,23,42,0.06)] transition-[box-shadow,border-color] duration-200 hover:shadow-lift sm:p-5 ${leftRail}`}
     >
-      {/* Header: initials badge, title, bookmark */}
+      {/* Header: initials badge, title, share + bookmark */}
       <div className="flex items-start gap-3">
         <span
           aria-hidden
@@ -140,35 +156,51 @@ export default function JobCard({
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={(event) => {
-            event.stopPropagation();
-            onToggleSave(job.id);
-          }}
-          aria-pressed={isSaved}
-          aria-label={isSaved ? t(lang, "cardUnsave") : t(lang, "cardSave")}
-          className={`grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors duration-200 ${
-            isSaved
-              ? "border-brand/30 bg-emerald-50 text-brand"
-              : "border-line bg-white text-ink-soft hover:border-brand/30 hover:text-brand"
-          }`}
-        >
-          <motion.span
-            key={isSaved ? "saved" : "unsaved"}
-            initial={{ scale: 0.6 }}
-            animate={{ scale: 1 }}
-            transition={{ type: "spring", stiffness: 520, damping: 18 }}
-            className="grid place-items-center"
+        <div className="flex shrink-0 items-center gap-1.5">
+          {/* One-tap WhatsApp share — never opens the drawer */}
+          <a
+            href={shareHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(event) => event.stopPropagation()}
+            aria-label={t(lang, "cardShare")}
+            title={t(lang, "cardShare")}
+            className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line bg-white text-ink-soft transition-colors duration-200 hover:border-[#25D366]/50 hover:bg-[#25D366]/10 hover:text-[#128C7E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]/40"
           >
-            <Bookmark
-              size={16}
-              strokeWidth={2.2}
-              aria-hidden
-              className={isSaved ? "fill-current" : undefined}
-            />
-          </motion.span>
-        </button>
+            <WhatsAppIcon size={16} />
+          </a>
+
+          <button
+            type="button"
+            onClick={(event) => {
+              event.stopPropagation();
+              onToggleSave(job.id);
+            }}
+            aria-pressed={isSaved}
+            aria-label={isSaved ? t(lang, "cardUnsave") : t(lang, "cardSave")}
+            title={isSaved ? t(lang, "cardUnsave") : t(lang, "cardSave")}
+            className={`grid h-9 w-9 shrink-0 place-items-center rounded-full border transition-colors duration-200 ${
+              isSaved
+                ? "border-brand/30 bg-emerald-50 text-brand"
+                : "border-line bg-white text-ink-soft hover:border-brand/30 hover:text-brand"
+            }`}
+          >
+            <motion.span
+              key={isSaved ? "saved" : "unsaved"}
+              initial={{ scale: 0.6 }}
+              animate={{ scale: 1 }}
+              transition={{ type: "spring", stiffness: 520, damping: 18 }}
+              className="grid place-items-center"
+            >
+              <Bookmark
+                size={16}
+                strokeWidth={2.2}
+                aria-hidden
+                className={isSaved ? "fill-current" : undefined}
+              />
+            </motion.span>
+          </button>
+        </div>
       </div>
 
       {/* Key facts — the remuneration pill keeps its own row so neighbouring
@@ -193,10 +225,10 @@ export default function JobCard({
       </div>
 
       {/* Category, last date and live countdown */}
-      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-line/80 pt-3">
+      <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-slate-200/80 pt-3">
         <div className="flex min-w-0 items-center gap-2">
           <span
-            className={`shrink-0 rounded-md border px-1.5 py-0.5 text-[10.5px] font-bold uppercase tracking-wide ${accent.badge}`}
+            className={`shrink-0 rounded-md border px-2 py-0.5 text-[10.5px] font-bold uppercase tracking-wide ${accent.badge}`}
           >
             {categoryLabel(lang, job.category)}
           </span>
@@ -211,7 +243,7 @@ export default function JobCard({
 
         <span
           suppressHydrationWarning
-          className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-semibold leading-tight ${
+          className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-1 text-[11px] font-bold leading-tight ${
             DEADLINE_STYLES[deadline.state]
           }`}
         >

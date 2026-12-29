@@ -14,12 +14,12 @@ import {
   Mail,
   MapPin,
   Megaphone,
-  MessageCircle,
   ShieldCheck,
   Smartphone,
 } from "lucide-react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { t, type Lang, type TranslationKey } from "@/lib/i18n";
 import { useStoredLang } from "@/lib/local-store";
 import {
@@ -241,7 +241,7 @@ function AboutContent({ lang }: { lang: Lang }) {
           rel="noopener noreferrer"
           className={secondaryButton}
         >
-          <MessageCircle size={15} aria-hidden />
+          <WhatsAppIcon size={15} className="shrink-0" />
           {t(lang, "aboutCtaAlerts")}
         </a>
       </div>
@@ -266,7 +266,7 @@ function ContactContent({ lang }: { lang: Lang }) {
 
       <div className="mt-8 space-y-3.5">
         <Card
-          icon={<MessageCircle size={16} aria-hidden />}
+          icon={<WhatsAppIcon size={16} />}
           title={t(lang, "contactJobTitle")}
         >
           <p>{t(lang, "contactJobBody")}</p>
@@ -277,7 +277,7 @@ function ContactContent({ lang }: { lang: Lang }) {
               rel="noopener noreferrer"
               className={primaryButton}
             >
-              <MessageCircle size={15} aria-hidden />
+              <WhatsAppIcon size={15} className="shrink-0" />
               {t(lang, "contactWhatsAppCta")}
             </a>
             <a href={`mailto:${CONTACT_EMAIL}`} className={secondaryButton}>

@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { Bookmark, ChevronDown, RotateCcw } from "lucide-react";
+import { Archive, Bookmark, ChevronDown, RotateCcw } from "lucide-react";
 import { categoryLabel, localizeField, t, type Lang } from "@/lib/i18n";
 import { CATEGORY_FILTERS, type CategoryFilter } from "@/types/job";
 
@@ -20,6 +20,9 @@ interface FilterBarProps {
   showSaved: boolean;
   onToggleSaved: () => void;
   savedCount: number;
+  showClosed: boolean;
+  onToggleClosed: () => void;
+  closedCount: number;
   activeFilterCount: number;
   onClear: () => void;
 }
@@ -43,6 +46,9 @@ export default function FilterBar({
   showSaved,
   onToggleSaved,
   savedCount,
+  showClosed,
+  onToggleClosed,
+  closedCount,
   activeFilterCount,
   onClear,
 }: FilterBarProps) {
@@ -50,6 +56,10 @@ export default function FilterBar({
     savedCount > 0
       ? t(lang, "filterSavedCount", { count: savedCount })
       : t(lang, "filterSaved");
+  const closedLabel =
+    closedCount > 0
+      ? t(lang, "filterClosedCount", { count: closedCount })
+      : t(lang, "filterClosed");
 
   return (
     <div className="rounded-2xl border border-line bg-white/85 p-2.5 shadow-card backdrop-blur-sm sm:p-3">
@@ -134,6 +144,23 @@ export default function FilterBar({
             className={showSaved ? "fill-current" : ""}
           />
           <span>{savedLabel}</span>
+        </button>
+
+        {/* Closed archive toggle — expired recruitments stay browsable, but
+            never mix into the active feed above */}
+        <button
+          type="button"
+          role="switch"
+          aria-checked={showClosed}
+          onClick={onToggleClosed}
+          className={`inline-flex h-10 shrink-0 items-center gap-1.5 rounded-xl border px-3 text-[12.5px] font-semibold transition-colors duration-200 sm:text-[13px] ${
+            showClosed
+              ? "border-slate-300 bg-slate-100 text-slate-700"
+              : "border-line bg-white text-ink-soft hover:border-slate-300 hover:text-ink"
+          }`}
+        >
+          <Archive size={14} strokeWidth={2.2} aria-hidden />
+          <span>{closedLabel}</span>
         </button>
 
         <AnimatePresence initial={false}>

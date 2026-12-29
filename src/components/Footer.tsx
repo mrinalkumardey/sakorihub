@@ -6,6 +6,7 @@ import {
   Image as ImageIcon,
   Info,
 } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { t, type Lang } from "@/lib/i18n";
 import { CVDESK_URL, PIXARA_TOOLS_URL, WHATSAPP_CHANNEL_URL } from "@/lib/site";
 
@@ -143,10 +144,11 @@ export default function Footer({ lang }: FooterProps) {
               href={WHATSAPP_CHANNEL_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 rounded px-0.5 py-0.5 transition-colors duration-200 hover:text-brand"
+              aria-label={t(lang, "footerWhatsAppChannel")}
+              className="inline-flex items-center gap-1.5 rounded px-0.5 py-0.5 transition-colors duration-200 hover:text-brand"
             >
+              <WhatsAppIcon size={12} className="shrink-0" />
               {t(lang, "footerWhatsAppChannel")}
-              <ArrowUpRight size={11} aria-hidden className="shrink-0" />
             </a>
           </nav>
 

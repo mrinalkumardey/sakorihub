@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Briefcase, MessageCircle } from "lucide-react";
+import { Briefcase } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { LANG_OPTIONS, t, type Lang } from "@/lib/i18n";
 import { WHATSAPP_CHANNEL_URL } from "@/lib/site";
 
@@ -76,11 +77,9 @@ export default function Navbar({ lang, onLangChange }: NavbarProps) {
             aria-label={t(lang, "navWhatsAppAria")}
             className="group inline-flex h-9 items-center gap-2 rounded-full bg-brand px-3 text-xs font-semibold text-white shadow-[0_10px_24px_-14px_rgba(4,120,87,0.95)] transition-colors duration-200 hover:bg-brand-bright sm:h-10 sm:px-4 sm:text-sm"
           >
-            <MessageCircle
+            <WhatsAppIcon
               size={16}
-              strokeWidth={2.2}
-              aria-hidden
-              className="transition-transform duration-200 group-hover:-rotate-6"
+              className="shrink-0 transition-transform duration-200 group-hover:-rotate-6"
             />
             <span className="hidden sm:inline">{t(lang, "navWhatsApp")}</span>
           </a>

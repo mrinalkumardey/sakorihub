@@ -8,7 +8,7 @@ import {
   useState,
 } from "react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
-import { Bookmark, RotateCcw, SearchX } from "lucide-react";
+import { Archive, Bookmark, ChevronDown, RotateCcw, SearchX } from "lucide-react";
 import jobsData from "../../data/jobs.json";
 import FilterBar from "@/components/FilterBar";
 import Footer from "@/components/Footer";
@@ -32,6 +32,8 @@ const JOBS = jobsData as Job[];
 const ALL = "All";
 /** "Closing this week" in the hero snapshot counts confirmed dates inside 7 days. */
 const CLOSING_SOON_WINDOW_DAYS = 7;
+/** Cards rendered per page; "Load More" reveals the next batch. */
+const PAGE_SIZE = 12;
 
 export default function Home() {
   /* Language + bookmarks live in a small localStorage store. */
@@ -45,6 +47,8 @@ export default function Home() {
   const [qualification, setQualification] = useState<string>(ALL);
   const [district, setDistrict] = useState<string>(ALL);
   const [showSaved, setShowSaved] = useState(false);
+  /* Active feed by default; the Closed pill switches to the expired archive. */
+  const [showClosed, setShowClosed] = useState(false);
 
   const [selectedJobId, setSelectedJobId] = useState<string | null>(null);
   const [today, setToday] = useState<string>(() => getTodayIso());
@@ -80,6 +84,9 @@ export default function Home() {
     [today],
   );
 
+  /* Expired entries are archived, never deleted — this is the Closed pill count. */
+  const closedCount = JOBS.length - activeCount;
+
   /* --- Hero snapshot: active jobs · total vacancies · closing this week --- */
   const vacanciesLabel = useMemo(
     () =>
@@ -107,6 +114,9 @@ export default function Home() {
     const needle = deferredQuery.trim().toLowerCase();
 
     const matches = JOBS.filter((job) => {
+      // Open feed (incl. pending-date posts) vs. the Closed archive.
+      const isActive = isJobActive(job, today);
+      if (showClosed ? isActive : !isActive) return false;
       if (category !== ALL && job.category !== category) return false;
       if (qualification !== ALL && job.qualification_level !== qualification)
         return false;
@@ -139,11 +149,21 @@ export default function Home() {
     qualification,
     district,
     showSaved,
+    showClosed,
     savedIds,
     deferredQuery,
     lang,
     today,
   ]);
+
+  /* --- Pagination: 12 cards per page; every filter change resets it --- */
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const visibleJobs = filteredJobs.slice(0, visibleCount);
+  const remainingCount = filteredJobs.length - visibleJobs.length;
+
+  const handleLoadMore = useCallback(() => {
+    setVisibleCount((count) => count + PAGE_SIZE);
+  }, []);
 
   const selectedJob = useMemo(
     () => JOBS.find((job) => job.id === selectedJobId) ?? null,
@@ -155,6 +175,7 @@ export default function Home() {
     (qualification !== ALL ? 1 : 0) +
     (district !== ALL ? 1 : 0) +
     (showSaved ? 1 : 0) +
+    (showClosed ? 1 : 0) +
     (query.trim().length > 0 ? 1 : 0);
 
   const savedIsEmpty = showSaved && savedIds.length === 0;
@@ -169,6 +190,39 @@ export default function Home() {
     setQualification(ALL);
     setDistrict(ALL);
     setShowSaved(false);
+    setShowClosed(false);
+    setVisibleCount(PAGE_SIZE);
+  }, []);
+
+  /* Any filter or search change restarts the grid at the first page. */
+  const handleQueryChange = useCallback((value: string) => {
+    setQuery(value);
+    setVisibleCount(PAGE_SIZE);
+  }, []);
+
+  const handleCategoryChange = useCallback((value: CategoryFilter) => {
+    setCategory(value);
+    setVisibleCount(PAGE_SIZE);
+  }, []);
+
+  const handleQualificationChange = useCallback((value: string) => {
+    setQualification(value);
+    setVisibleCount(PAGE_SIZE);
+  }, []);
+
+  const handleDistrictChange = useCallback((value: string) => {
+    setDistrict(value);
+    setVisibleCount(PAGE_SIZE);
+  }, []);
+
+  const handleToggleSaved = useCallback(() => {
+    setShowSaved((previous) => !previous);
+    setVisibleCount(PAGE_SIZE);
+  }, []);
+
+  const handleToggleClosed = useCallback(() => {
+    setShowClosed((previous) => !previous);
+    setVisibleCount(PAGE_SIZE);
   }, []);
 
   /* --- Render ------------------------------------------------------- */
@@ -185,7 +239,7 @@ export default function Home() {
           <Hero
             lang={lang}
             query={query}
-            onQueryChange={setQuery}
+            onQueryChange={handleQueryChange}
             activeCount={activeCount}
             vacanciesLabel={vacanciesLabel}
             closingThisWeek={closingThisWeek}
@@ -198,47 +252,72 @@ export default function Home() {
             <FilterBar
               lang={lang}
               category={category}
-              onCategoryChange={setCategory}
+              onCategoryChange={handleCategoryChange}
               qualification={qualification}
               qualifications={qualifications}
-              onQualificationChange={setQualification}
+              onQualificationChange={handleQualificationChange}
               district={district}
               districts={districts}
-              onDistrictChange={setDistrict}
+              onDistrictChange={handleDistrictChange}
               showSaved={showSaved}
-              onToggleSaved={() => setShowSaved((previous) => !previous)}
+              onToggleSaved={handleToggleSaved}
               savedCount={savedIds.length}
+              showClosed={showClosed}
+              onToggleClosed={handleToggleClosed}
+              closedCount={closedCount}
               activeFilterCount={activeFilterCount}
               onClear={handleClearFilters}
             />
 
             <p className="mt-4 text-[12.5px] font-medium text-ink-soft sm:text-[13px]">
               {t(lang, "resultsCount", {
-                shown: filteredJobs.length,
-                total: JOBS.length,
+                shown: visibleJobs.length,
+                total: filteredJobs.length,
               })}
             </p>
 
+            {showClosed && (
+              <p className="mt-2 inline-flex items-center gap-1.5 rounded-full border border-slate-300 bg-slate-100 px-2.5 py-1 text-[11.5px] font-semibold text-slate-600">
+                <Archive size={12} aria-hidden className="shrink-0" />
+                {t(lang, "closedArchiveNote")}
+              </p>
+            )}
+
             {filteredJobs.length > 0 ? (
-              <motion.div
-                layout
-                className="mt-3 grid grid-cols-1 gap-3.5 sm:gap-4 md:grid-cols-2"
-              >
-                <AnimatePresence mode="popLayout" initial={false}>
-                  {filteredJobs.map((job, index) => (
-                    <JobCard
-                      key={job.id}
-                      job={job}
-                      lang={lang}
-                      todayIso={today}
-                      index={index}
-                      isSaved={savedIds.includes(job.id)}
-                      onToggleSave={toggleSaved}
-                      onOpen={handleOpenJob}
-                    />
-                  ))}
-                </AnimatePresence>
-              </motion.div>
+              <>
+                <motion.div
+                  layout
+                  className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2"
+                >
+                  <AnimatePresence mode="popLayout" initial={false}>
+                    {visibleJobs.map((job, index) => (
+                      <JobCard
+                        key={job.id}
+                        job={job}
+                        lang={lang}
+                        todayIso={today}
+                        index={index}
+                        isSaved={savedIds.includes(job.id)}
+                        onToggleSave={toggleSaved}
+                        onOpen={handleOpenJob}
+                      />
+                    ))}
+                  </AnimatePresence>
+                </motion.div>
+
+                {remainingCount > 0 && (
+                  <div className="mt-6 flex justify-center">
+                    <button
+                      type="button"
+                      onClick={handleLoadMore}
+                      className="inline-flex h-11 items-center justify-center gap-1.5 rounded-full border border-line bg-white px-5 text-[13px] font-semibold text-ink shadow-card transition-colors duration-200 hover:border-brand/40 hover:text-brand"
+                    >
+                      {t(lang, "loadMoreOpenings", { count: remainingCount })}
+                      <ChevronDown size={15} strokeWidth={2.4} aria-hidden />
+                    </button>
+                  </div>
+                )}
+              </>
             ) : (
               <EmptyState
                 lang={lang}
