@@ -164,6 +164,7 @@ function DrawerPanel({
   // No confirmed last date in the source: show a note instead of a countdown.
   const pendingDate = isLastDatePending(job);
   const title = pickText(lang, job.title_en, job.title_as);
+  const organization = localizeField(job.organization, lang);
   const summary = lang === "as" ? job.summary_as : job.summary_en;
   const steps = lang === "as" ? job.how_to_apply_as : job.how_to_apply_en;
   const shareHref = `https://wa.me/?text=${encodeURIComponent(buildShareText(job, lang))}`;
@@ -208,7 +209,7 @@ function DrawerPanel({
         className="mx-auto mt-2.5 h-1.5 w-10 shrink-0 rounded-full bg-slate-200 sm:hidden"
       />
 
-      {/* Header: organisation, inline language toggle, close */}
+      {/* Header: post name, inline language toggle, close */}
       <div className="flex shrink-0 items-center gap-2.5 border-b border-line/80 px-4 py-3 sm:gap-3 sm:px-6">
         <span
           aria-hidden
@@ -219,7 +220,7 @@ function DrawerPanel({
 
         <div className="min-w-0 flex-1">
           <p className="truncate text-[12.5px] font-semibold text-ink">
-            {localizeField(job.organization, lang)}
+            {title}
           </p>
           <p className="truncate text-[11px] font-semibold text-brand">
             {categoryLabel(lang, job.category)}
@@ -274,8 +275,11 @@ function DrawerPanel({
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h2 className="text-pretty text-[19px] font-extrabold leading-tight tracking-tight text-ink sm:text-[22px]">
-              {title}
+              {organization}
             </h2>
+            <p className="mt-1 text-pretty text-[13px] font-semibold leading-snug text-ink-soft sm:text-[14.5px]">
+              {title}
+            </p>
             <p className="mt-1.5 text-[11.5px] font-medium text-ink-soft">
               {t(lang, "drawerPostedOn", {
                 date: formatDate(job.posted_at, lang),

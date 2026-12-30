@@ -258,19 +258,24 @@ export default function JobDetail({
               </div>
 
               <div className="mt-3 flex items-start justify-between gap-3">
-                <div className="min-w-0">
-                  <h1 className="text-pretty text-[22px] font-extrabold leading-tight tracking-tight text-ink sm:text-[28px]">
-                    {title}
-                  </h1>
-                  <p className="mt-2.5 flex items-center gap-2 text-[13px] font-semibold text-ink sm:text-[14px]">
-                    <span
-                      aria-hidden
-                      className={`grid h-8 w-8 shrink-0 place-items-center rounded-xl border text-[11px] font-extrabold ${accent.monogram}`}
-                    >
-                      {initialsOf(job.organization)}
+                <div className="flex min-w-0 items-start gap-2.5 sm:gap-3">
+                  <span
+                    aria-hidden
+                    className={`mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-xl border text-[11.5px] font-extrabold sm:h-11 sm:w-11 sm:text-[13px] ${accent.monogram}`}
+                  >
+                    {initialsOf(job.organization)}
+                  </span>
+                  {/* One <h1> carrying both the organisation (primary, bold) and
+                      the post name (secondary) so search engines still read the
+                      full headline: organisation + post name. */}
+                  <h1 className="text-pretty">
+                    <span className="block text-[19px] font-extrabold leading-tight tracking-tight text-ink sm:text-[26px]">
+                      {organization}
                     </span>
-                    <span className="min-w-0 truncate">{organization}</span>
-                  </p>
+                    <span className="mt-1 block text-[13.5px] font-semibold leading-snug text-ink-soft sm:text-[15.5px]">
+                      {title}
+                    </span>
+                  </h1>
                 </div>
 
                 <div className="flex shrink-0 items-center gap-1.5">
@@ -729,14 +734,11 @@ function RelatedCard({ item, lang, today }: RelatedCardProps) {
       >
         {categoryLabel(lang, item.category)}
       </span>
-      <span className="text-pretty text-[13px] font-bold leading-snug text-ink transition-colors duration-200 group-hover:text-brand">
-        {pickText(lang, item.title_en, item.title_as)}
+      <span className="line-clamp-2 text-[13px] font-bold leading-snug text-ink transition-colors duration-200 group-hover:text-brand">
+        {localizeField(item.organization, lang)}
       </span>
-      <span className="flex items-center gap-1.5 text-[11.5px] text-ink-soft">
-        <Building2 size={12} aria-hidden className="shrink-0 text-slate-400" />
-        <span className="truncate">
-          {localizeField(item.organization, lang)}
-        </span>
+      <span className="line-clamp-2 text-[11.5px] font-medium leading-snug text-ink-soft">
+        {pickText(lang, item.title_en, item.title_as)}
       </span>
       <span className="mt-auto flex flex-wrap items-center justify-between gap-1.5 border-t border-slate-200/80 pt-2">
         <span className="text-[11px] text-ink-soft">

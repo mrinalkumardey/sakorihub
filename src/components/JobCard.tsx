@@ -4,7 +4,6 @@ import type { ReactNode } from "react";
 import { motion } from "framer-motion";
 import {
   Bookmark,
-  Building2,
   Clock,
   GraduationCap,
   MapPin,
@@ -32,6 +31,7 @@ import {
   getJobDeadline,
   initialsOf,
   isLastDatePending,
+  isNewJob,
   type Job,
 } from "@/types/job";
 
@@ -62,6 +62,8 @@ export default function JobCard({
   const pendingDate = isLastDatePending(job);
   const accent = categoryAccent(job.category);
   const leftRail = deadline.state === "closed" ? CLOSED_RAIL : accent.left;
+  // Fresh openings get a "NEW" pill; closed ones never do.
+  const isNew = isNewJob(job, todayIso);
   const title = pickText(lang, job.title_en, job.title_as);
   const organization = localizeField(job.organization, lang);
   const remuneration = localizeField(job.remuneration, lang);
@@ -87,7 +89,7 @@ export default function JobCard({
       onClick={() => onOpen(job.id)}
       className={`group relative flex h-full cursor-pointer flex-col gap-3.5 rounded-2xl ${CARD_SURFACE} bg-white p-4 shadow-[0_1px_3px_rgba(15,23,42,0.06)] transition-[box-shadow,border-color] duration-200 hover:shadow-lift sm:p-5 ${leftRail}`}
     >
-      {/* Header: initials badge, title, share + bookmark */}
+      {/* Header: initials badge, organisation heading, share + bookmark */}
       <div className="flex items-start gap-3">
         <span
           aria-hidden
@@ -97,11 +99,13 @@ export default function JobCard({
         </span>
 
         <div className="min-w-0 flex-1">
-          <h3 className="text-pretty text-[15px] font-bold leading-snug tracking-tight text-ink sm:text-base">
+          <h3 className="text-[15px] font-bold leading-snug tracking-tight text-ink sm:text-base">
             {/* A real link to the job's own page so crawlers and "open in new
-                tab" see a stable URL; a plain click still opens the drawer. */}
+                tab" see a stable URL; a plain click still opens the drawer.
+                Long board names wrap to two lines instead of being cut off. */}
             <a
               href={getJobPath(job)}
+              title={organization}
               onClick={(event) => {
                 event.stopPropagation();
                 // Ctrl/Cmd/Shift/middle click: let the browser open the page.
@@ -117,14 +121,16 @@ export default function JobCard({
                 event.preventDefault();
                 onOpen(job.id);
               }}
-              className="rounded-md text-left transition-colors duration-200 group-hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40"
+              className="line-clamp-2 rounded-md text-left transition-colors duration-200 group-hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40"
             >
-              {title}
+              {organization}
             </a>
           </h3>
-          <p className="mt-1 flex items-center gap-1.5 text-[12.5px] text-ink-soft sm:text-[13px]">
-            <Building2 size={13} aria-hidden className="shrink-0 text-slate-400" />
-            <span className="truncate">{organization}</span>
+          <p
+            title={title}
+            className="mt-1 line-clamp-2 text-[12.5px] font-medium leading-snug text-ink-soft sm:text-[13px]"
+          >
+            {title}
           </p>
         </div>
 
@@ -196,15 +202,20 @@ export default function JobCard({
         </div>
       </div>
 
-      {/* Category, last date and live countdown */}
+      {/* Category, NEW pill, last date and live countdown */}
       <div className="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-slate-200/80 pt-3">
-        <div className="flex min-w-0 items-center gap-2">
+        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5">
           <span
             className={`shrink-0 rounded-md border px-2 py-0.5 text-[10.5px] font-bold uppercase tracking-wide ${accent.badge}`}
           >
             {categoryLabel(lang, job.category)}
           </span>
-          <span className="truncate text-[11.5px] text-ink-soft">
+          {isNew && (
+            <span className="shrink-0 rounded-full bg-rose-500 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white shadow-[0_1px_2px_rgba(190,18,60,0.35)]">
+              {t(lang, "cardNew")}
+            </span>
+          )}
+          <span className="text-[11.5px] text-ink-soft">
             {pendingDate
               ? t(lang, "cardLastDatePending")
               : t(lang, "cardLastDate", {

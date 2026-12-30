@@ -127,6 +127,63 @@ export function isJobActive(job: Job, today: string): boolean {
   return state !== "closed";
 }
 
+/** How many days a freshly posted opening keeps its "NEW" badge. */
+export const NEW_JOB_WINDOW_DAYS = 3;
+
+/**
+ * True for an active opening posted within the last `NEW_JOB_WINDOW_DAYS` days
+ * (`posted_at` compared against `today`). Closed openings never qualify, and a
+ * future-dated `posted_at` — possible when the scraper's clock runs ahead of the
+ * visitor's — counts as new as well.
+ */
+export function isNewJob(job: Job, today: string): boolean {
+  if (!isJobActive(job, today)) return false;
+
+  const posted = isoToUtcMs(job.posted_at);
+  const base = isoToUtcMs(today);
+  if (Number.isNaN(posted) || Number.isNaN(base)) return false;
+
+  const ageDays = Math.round((base - posted) / MS_PER_DAY);
+  return ageDays <= NEW_JOB_WINDOW_DAYS;
+}
+
+/**
+ * Homepage feed order.
+ *
+ * Active openings come first, newest `posted_at` on top, so a freshly added or
+ * scraped listing always lands at the start of the grid instead of the bottom.
+ * Ties fall back to the soonest confirmed `last_date` (a pending date sorts after
+ * every real one) and finally to the original dataset order. Closed openings
+ * close out the list, most recently closed first.
+ */
+export function sortJobsForFeed(jobs: Job[], today: string): Job[] {
+  const deadlineRank = (job: Job): number => {
+    const { daysLeft, state } = getJobDeadline(job, today);
+    if (state === "pending") return Number.MAX_SAFE_INTEGER;
+    return daysLeft;
+  };
+
+  return [...jobs].sort((a, b) => {
+    const activeA = isJobActive(a, today);
+    const activeB = isJobActive(b, today);
+    if (activeA !== activeB) return activeA ? -1 : 1;
+
+    if (activeA) {
+      const posted = b.posted_at.localeCompare(a.posted_at);
+      if (posted !== 0) return posted;
+
+      const deadline = deadlineRank(a) - deadlineRank(b);
+      if (deadline !== 0) return deadline;
+    } else {
+      const closed = b.last_date.localeCompare(a.last_date);
+      if (closed !== 0) return closed;
+    }
+
+    // Array#sort is stable, so equal entries keep the dataset order.
+    return 0;
+  });
+}
+
 /**
  * Closing-soonest first, then openings whose last date is still pending, with
  * closed openings last. Ties fall back to the most recently posted job.

@@ -22,7 +22,7 @@ import {
   daysUntil,
   isJobActive,
   parseVacancies,
-  sortJobsByDeadline,
+  sortJobsForFeed,
   todayIso as getTodayIso,
   type CategoryFilter,
   type Job,
@@ -143,7 +143,9 @@ export default function Home() {
       return haystack.includes(needle);
     });
 
-    return sortJobsByDeadline(matches, today);
+    // Newest `posted_at` first for the open feed; closed openings sort by most
+    // recently closed, so a freshly scraped listing always lands at the top.
+    return sortJobsForFeed(matches, today);
   }, [
     category,
     qualification,
