@@ -258,6 +258,49 @@
     "source": "auto"
   },
   {
+    "id": "junior-engineer-civil",
+    "title_en": "Junior Engineer (Civil)",
+    "title_as": "জুনিয়ৰ ইঞ্জিনিয়াৰ (চিভিল)",
+    "organization": "Assam Rural Infrastructure and Agricultural Services (ARIAS) Society",
+    "category": "Walk-in",
+    "vacancies": "10 Posts",
+    "location": "Guwahati",
+    "qualification_level": "Diploma",
+    "qualification_text_en": "Candidates must have a regular 3-year Diploma in Civil Engineering/Civil Engineering and Planning/Construction Technology from an AICTE-recognised institute, with at least 5 years of experience in civil engineering works.",
+    "qualification_text_as": "প্ৰাৰ্থীসকলৰ AICTE-স্বীকৃত প্ৰতিষ্ঠানৰ পৰা চিভিল ইঞ্জিনিয়াৰিং/চিভিল ইঞ্জিনিয়াৰিং এণ্ড প্লেনিং/কনষ্ট্ৰাকচন টেকন'লজীত নিয়মীয়া ৩ বছৰীয়া ডিপ্লমা আৰু চিভিল ইঞ্জিনিয়াৰিং কামত ন্যূনতম ৫ বছৰৰ অভিজ্ঞতা থাকিব লাগিব।",
+    "remuneration": "₹50,000 – ₹60,000 per month",
+    "age_limit": "Not mentioned (as per notification)",
+    "application_fee": "No application fee",
+    "start_date": "2026-12-31",
+    "last_date": "2027-01-07",
+    "selection_process_en": "MCQ-based Written Test, Practical Test/Presentation, followed by Personal Interview",
+    "selection_process_as": "MCQ-ভিত্তিক লিখিত পৰীক্ষা, প্ৰায়োগিক পৰীক্ষা/প্ৰেজেণ্টেচন, তাৰ পিছত ব্যক্তিগত সাক্ষাৎকাৰ",
+    "summary_en": [
+      "ARIAS Society invites candidates for 10 temporary contractual Junior Engineer (Civil) posts under the SWIFT Project.",
+      "Eligibility: regular 3-year Diploma in Civil Engineering with at least 5 years of relevant experience.",
+      "Walk-in interview on 7 January 2027 at ARIAS Society, Six-mile, Guwahati; registration 9:00 am to 10:00 am."
+    ],
+    "summary_as": [
+      "SWIFT প্ৰকল্পৰ অধীনত ARIAS Society-এ ১০টা অস্থায়ী চুক্তিভিত্তিক জুনিয়ৰ ইঞ্জিনিয়াৰ (চিভিল) পদৰ বাবে প্ৰাৰ্থী বিচাৰিছে।",
+      "যোগ্যতা: চিভিল ইঞ্জিনিয়াৰিংত নিয়মীয়া ৩ বছৰীয়া ডিপ্লমা আৰু ন্যূনতম ৫ বছৰৰ প্ৰাসংগিক অভিজ্ঞতা।",
+      "৭ জানুৱাৰী ২০২৭ত গুৱাহাটীৰ ছিক্সমাইলত ARIAS Society-ত ৱাক-ইন সাক্ষাৎকাৰ; পঞ্জীয়ন পুৱা ৯:০০ৰ পৰা ১০:০০ বজালৈ।"
+    ],
+    "how_to_apply_en": [
+      "Download the prescribed CV/application format from the ARIAS Society website.",
+      "Fill the form and carry all original certificates, experience proof, ID proof, salary certificate and two passport photos.",
+      "Attend the walk-in interview on 7 January 2027 at ARIAS Society, Agriculture Campus, Six-mile, Guwahati, registering by 10:00 am."
+    ],
+    "how_to_apply_as": [
+      "ARIAS Society-ৰ ৱেবছাইটৰ পৰা নিৰ্ধাৰিত CV/আবেদন ফৰ্ম ডাউনলোড কৰক।",
+      "ফৰ্ম পূৰণ কৰি সকলো মূল প্ৰমাণপত্ৰ, অভিজ্ঞতাৰ প্ৰমাণ, পৰিচয় পত্ৰ, দৰমহাৰ প্ৰমাণপত্ৰ আৰু দুখন পাছপ'ৰ্ট ফটো লগত লৈ যাওক।",
+      "৭ জানুৱাৰী ২০২৭ত গুৱাহাটীৰ ছিক্সমাইল, Agriculture Campus-ত ARIAS Society-ত ৱাক-ইন সাক্ষাৎকাৰত উপস্থিত থাকক; পুৱা ১০:০০ বজাৰ ভিতৰত পঞ্জীয়ন কৰক।"
+    ],
+    "official_apply_url": "https://www.arias.in/download/ARIAS%20Society-Standard%20Format%20of%20CV%20for%20applicants.docx",
+    "official_pdf_url": "https://www.arias.in/download/SWIFT/Dec2026/Web%20Version-Recruitment%20Notice%20(Walk%20In%20Interview)-SWIFT_JE_signed.pdf",
+    "posted_at": "2026-12-31",
+    "source": "auto"
+  },
+  {
     "id": "assistant-manager-grade-a-rdbs-rajbhasha-protocol-and",
     "title_en": "Assistant Manager (Grade A) – RDBS, Rajbhasha & Protocol and Security Service",
     "title_as": "সহকাৰী মেনেজাৰ (গ্ৰেড এ) – RDBS, ৰাজভাষা আৰু প্ৰটোকল এণ্ড চিকিউৰিটি সেৱা",
@@ -268,9 +311,9 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Candidates need a Bachelor's degree in any discipline with at least 60% marks (55% for SC/ST/PwBD) or a postgraduate degree/MBA/PGDM with 55% marks, while Specialist, Rajbhasha and Protocol & Security posts require the prescribed discipline-wise qualification.",
     "qualification_text_as": "প্ৰাৰ্থীৰ যিকোনো বিষয়ত স্নাতক ডিগ্ৰীত অন্তত ৬০% নম্বৰ (SC/ST/PwBDৰ বাবে ৫৫%) বা স্নাতকোত্তৰ/MBA/PGDMত ৫৫% নম্বৰ থাকিব লাগিব, আনহাতে বিশেষজ্ঞ, ৰাজভাষা আৰু প্ৰটোকল এণ্ড চিকিউৰিটি পদৰ বাবে নিৰ্ধাৰিত বিষয়ভিত্তিক যোগ্যতা প্ৰয়োজন।",
-    "remuneration": "₹62,500 – ₹1,26,100 (starting basic ₹62,500; gross approx. ₹1,33,730)",
-    "age_limit": "21 – 30 years for RDBS/Rajbhasha; 25 – 40 years for Protocol & Security Service (as on 01-12-2026; relaxation as per govt norms)",
-    "application_fee": "₹850 (General/OBC) / ₹150 intimation charges (SC/ST/PwBD), GST extra",
+    "remuneration": "₹62,500 – ₹1,26,100 (starting basic ₹62,500; initial gross approx. ₹1,33,730)",
+    "age_limit": "21 – 30 years for RDBS & Rajbhasha; 25 – 40 years for Protocol & Security Service (as on 01-12-2026; relaxation as per govt norms)",
+    "application_fee": "₹850 (General/OBC) / ₹150 intimation charges only for SC/ST/PwBD; GST extra",
     "start_date": "2026-12-23",
     "last_date": "2027-01-11",
     "selection_process_en": "Preliminary Examination + Main Examination + Psychometric Test + Interview (50 marks) for RDBS and Rajbhasha; Online Examination + Psychometric Test + Interview (50 marks) for Protocol & Security Service",
@@ -311,8 +354,8 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Graduate or Postgraduate degree in any discipline (60% for General/OBC/EWS, 55% for SC/ST) for Generalist; specialist posts require B.Com/MBA/CA/CMA, Maths/Statistics/Actuarial, B.E./B.Tech/MCA, Law, or MBBS/BDS as prescribed.",
     "qualification_text_as": "সাধাৰণ শাখাৰ বাবে যিকোনো বিষয়ত স্নাতক বা স্নাতকোত্তৰ ডিগ্ৰী (সাধাৰণ/OBC/EWS ৬০%, SC/ST ৫৫%); বিশেষজ্ঞ পদৰ বাবে নিৰ্ধাৰিত অনুসৰি B.Com/MBA/CA/CMA, গণিত/পৰিসংখ্যা/এক্টুৱেৰিয়েল, B.E./B.Tech/MCA, আইন বা MBBS/BDS ডিগ্ৰী।",
-    "remuneration": "₹50,925 – ₹96,765 (Basic Pay ₹50,925; approx. gross ₹85,000 per month)",
-    "age_limit": "21 – 30 years (SC/ST 5 years, OBC 3 years, PwBD 10 years relaxation)",
+    "remuneration": "₹50,925 – ₹96,765 (Basic Pay ₹50,925; approx. gross ₹85,000)",
+    "age_limit": "21 – 30 years (relaxation: SC/ST 5 years, OBC 3 years, PwBD 10 years)",
     "application_fee": "₹1,000 (General/OBC/EWS) / ₹250 (SC/ST/PwBD)",
     "start_date": "2026-12-29",
     "last_date": "2027-01-12",
@@ -354,9 +397,9 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Candidates must have Graduate/Post Graduate or HSLC with ITI qualification depending on the post applied for.",
     "qualification_text_as": "প্ৰাৰ্থীয়ে আবেদন কৰা পদ অনুসৰি স্নাতক/স্নাতকোত্তৰ বা HSLCৰ সৈতে ITI যোগ্যতা থাকিব লাগিব।",
-    "remuneration": "As per MSSV Pay Matrix and Service Conditions / consolidated as per University norms",
-    "age_limit": "18 – 45/50 years (relaxation as per University/Govt norms)",
-    "application_fee": "₹1000 (Deputy Registrar/Assistant Professor) / ₹500 (Office Assistant/Electrician)",
+    "remuneration": "As per MSSV Pay Matrix and Service Conditions; Electrician-cum-MTS consolidated as per University norms",
+    "age_limit": "18 – 45 years (Office Assistant) / 18 – 50 years (Deputy Registrar) / As per Govt norms (other posts)",
+    "application_fee": "₹500 (Office Assistant/Electrician) / ₹1000 (Deputy Registrar/Assistant Professor)",
     "start_date": "2026-12-26",
     "last_date": "2027-01-13",
     "selection_process_en": "Screening of applications followed by interview/written test as decided by the university.",
@@ -427,6 +470,49 @@
     "official_apply_url": "https://sakorihub.com",
     "official_pdf_url": "https://sakorihub.com",
     "posted_at": "2026-12-28",
+    "source": "auto"
+  },
+  {
+    "id": "professor-associate-professor-and-assistant-professor",
+    "title_en": "Professor, Associate Professor and Assistant Professor",
+    "title_as": "প্ৰফেছৰ, সহযোগী প্ৰফেছৰ আৰু সহায়ক প্ৰফেছৰ",
+    "organization": "Dibrugarh University",
+    "category": "Assam Govt",
+    "vacancies": "7 Posts",
+    "location": "Dibrugarh",
+    "qualification_level": "Post Graduate",
+    "qualification_text_en": "Candidates must possess minimum qualifications as per UGC Regulations 2018, with Scopus/Web of Science publications for Professor and Associate Professor posts.",
+    "qualification_text_as": "প্ৰাৰ্থীসকলৰ ওচৰত UGC নিয়মাৱলী ২০১৮ অনুসৰি ন্যূনতম যোগ্যতা থাকিব লাগিব, আৰু প্ৰফেছৰ আৰু সহযোগী প্ৰফেছৰ পদৰ বাবে Scopus/Web of Science ত প্ৰকাশিত গৱেষণাপত্ৰ থাকিব লাগিব।",
+    "remuneration": "Professor ₹1,44,200 – ₹2,18,200; Associate Professor ₹1,31,400 – ₹2,17,100; Assistant Professor ₹57,700 – ₹1,82,400",
+    "age_limit": "As per UGC Regulations (relaxation as per govt norms)",
+    "application_fee": "₹2,000",
+    "start_date": "2027-01-01",
+    "last_date": "2027-01-15",
+    "selection_process_en": "Shortlisting as per UGC norms followed by interview",
+    "selection_process_as": "UGC নিয়মাৱলী অনুসৰি চৰ্টলিষ্টিং আৰু তাৰ পিছত সাক্ষাৎকাৰ",
+    "summary_en": [
+      "Dibrugarh University invites online applications for 7 teaching posts: 3 Professor, 2 Associate Professor and 2 Assistant Professor.",
+      "Eligibility is as per UGC Regulations 2018; Professor and Associate Professor posts require Scopus/Web of Science indexed publications.",
+      "Online applications open 1 January 2027 and close 15 January 2027; hard copy must reach the Registrar by 18 January 2027."
+    ],
+    "summary_as": [
+      "ডিব্ৰুগড় বিশ্ববিদ্যালয়ে ৭টা শিক্ষক পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে: ৩টা প্ৰফেছৰ, ২টা সহযোগী প্ৰফেছৰ আৰু ২টা সহায়ক প্ৰফেছৰ।",
+      "যোগ্যতা UGC নিয়মাৱলী ২০১৮ অনুসৰি; প্ৰফেছৰ আৰু সহযোগী প্ৰফেছৰ পদৰ বাবে Scopus/Web of Science ত সূচীভুক্ত গৱেষণাপত্ৰ প্ৰয়োজন।",
+      "অনলাইন আবেদন ১ জানুৱাৰী ২০২৭ ৰ পৰা আৰম্ভ হৈ ১৫ জানুৱাৰী ২০২৭ লৈ চলিব; হাৰ্ড কপি ১৮ জানুৱাৰী ২০২৭ ৰ ভিতৰত ৰেজিষ্ট্ৰাৰৰ ওচৰত জমা দিব লাগিব।"
+    ],
+    "how_to_apply_en": [
+      "Visit the online application portal and complete the registration process.",
+      "Log in, fill in personal and educational details, upload documents and pay the ₹2,000 fee via SBI Collect.",
+      "Submit the form and send a signed hard copy with documents and fee proof to the Registrar by 18 January 2027."
+    ],
+    "how_to_apply_as": [
+      "অনলাইন আবেদন পৰ্টেলত গৈ পঞ্জীয়ন প্ৰক্ৰিয়া সম্পূৰ্ণ কৰক।",
+      "লগইন কৰি ব্যক্তিগত আৰু শিক্ষাগত তথ্য পূৰণ কৰক, নথিপত্ৰ আপলোড কৰক আৰু SBI Collect ৰ জৰিয়তে ₹২,০০০ মাচুল পৰিশোধ কৰক।",
+      "ফৰ্ম জমা দি স্বাক্ষৰিত হাৰ্ড কপি, নথিপত্ৰ আৰু মাচুল পৰিশোধৰ প্ৰমাণসহ ১৮ জানুৱাৰী ২০২৭ ৰ ভিতৰত ৰেজিষ্ট্ৰাৰৰ ওচৰত পঠিয়াওক।"
+    ],
+    "official_apply_url": "https://dibrurec.samarth.edu.in/",
+    "official_pdf_url": "https://www.dibru.ac.in/posts/special-recruitment-drive-for-teaching-posts-under-some-reserved-categories",
+    "posted_at": "2026-12-31",
     "source": "auto"
   },
   {
@@ -553,8 +639,8 @@
       "আবেদন পত্ৰ পূৰণ কৰি প্ৰয়োজনীয় স্ব-প্ৰমাণিত নথি সংলগ্ন কৰক।",
       "পূৰ্ণ আবেদন ১৮.০১.২০২৭ তাৰিখৰ ভিতৰত ডিচি বঙাইগাঁও কাৰ্যালয়ত অফলাইনত জমা দিয়ক।"
     ],
-    "official_apply_url": "https://bongaigaon.assam.gov.in/sites/default/files/public_utility/x3715/bongaigaon/assets/2026/12/v2-bg6n2w/New%20Doc%2012-29-2026%2016.00-compressed.pdf",
-    "official_pdf_url": "https://scps.assam.gov.in/ShowDoc?path=/CMS/NoticeBoard/NoticeBoard_34.pdf",
+    "official_apply_url": "https://bongaigaon.assam.gov.in/",
+    "official_pdf_url": "https://bongaigaon.assam.gov.in/sites/default/files/public_utility/x3715/bongaigaon/assets/2026/12/v2-bg6n2w/New%20Doc%2012-29-2026%2016.00-compressed.pdf",
     "posted_at": "2026-12-30",
     "source": "auto"
   },
@@ -602,6 +688,49 @@
     "source": "auto"
   },
   {
+    "id": "technical-tradesman-group-c",
+    "title_en": "Technical & Tradesman (Group C)",
+    "title_as": "টেকনিকেল আৰু ট্ৰেডছমেন (গ্ৰুপ চি)",
+    "organization": "Directorate General Assam Rifles, Shillong",
+    "category": "Central / PSU",
+    "vacancies": "354 Posts",
+    "location": "All India (Rally at Jorhat / Diphu, Assam)",
+    "qualification_level": "HS (10+2)",
+    "qualification_text_en": "Class 10 or 10+2 pass with ITI certificate or Diploma in the relevant technical trade as specified for each post.",
+    "qualification_text_as": "প্ৰতিটো পদৰ বাবে নিৰ্ধাৰিত সংশ্লিষ্ট কাৰিকৰী ট্ৰেডত আইটিআই প্ৰমাণপত্ৰ বা ডিপ্লমাৰ সৈতে দশম বা দ্বাদশ শ্ৰেণী উত্তীৰ্ণ।",
+    "remuneration": "As per Assam Rifles Group C pay scale (as per notification)",
+    "age_limit": "18 – 23 years (Warrant Officer trades 18 – 25 years) as on 01-07-2026; relaxation as per govt norms",
+    "application_fee": "₹100 (General/OBC/EWS) / Nil (SC/ST/Ex-Servicemen)",
+    "start_date": "2026-12-29",
+    "last_date": "2027-01-18",
+    "selection_process_en": "PST/PET + Computer Based Test + Trade Skill Test + Medical Examination",
+    "selection_process_as": "পিএছটি/পিইটি + কম্পিউটাৰ বেছড টেষ্ট + ট্ৰেড স্কিল টেষ্ট + চিকিৎসা পৰীক্ষা",
+    "summary_en": [
+      "Assam Rifles invites online applications for 354 Group C Technical & Tradesman posts.",
+      "Eligibility: Class 10/10+2 with ITI or Diploma in the relevant trade.",
+      "Last date to apply online is 18 January 2027 (23:59 hrs)."
+    ],
+    "summary_as": [
+      "অসম ৰাইফলছে ৩৫৪টা গ্ৰুপ চি টেকনিকেল আৰু ট্ৰেডছমেন পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে।",
+      "যোগ্যতা: সংশ্লিষ্ট ট্ৰেডত আইটিআই বা ডিপ্লমাৰ সৈতে দশম/দ্বাদশ শ্ৰেণী উত্তীৰ্ণ।",
+      "অনলাইন আবেদনৰ শেষ তাৰিখ ১৮ জানুৱাৰী ২০২৭ (ৰাতি ২৩:৫৯ বজা)।"
+    ],
+    "how_to_apply_en": [
+      "Visit assamrifles.gov.in and complete One-Time Registration.",
+      "Login and fill the online application form, uploading required documents.",
+      "Pay the fee (₹100) and submit; print the application for records."
+    ],
+    "how_to_apply_as": [
+      "assamrifles.gov.in লৈ গৈ ওৱান-টাইম ৰেজিষ্ট্ৰেচন সম্পূৰ্ণ কৰক।",
+      "লগইন কৰি অনলাইন আবেদন পত্ৰ পূৰণ কৰক আৰু প্ৰয়োজনীয় নথিপত্ৰ আপলোড কৰক।",
+      "শুল্ক (₹১০০) পৰিশোধ কৰি জমা দিয়ক আৰু আবেদন পত্ৰৰ প্ৰিন্ট আউট ৰাখক।"
+    ],
+    "official_apply_url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+    "official_pdf_url": "https://assamrifles.gov.in/",
+    "posted_at": "2026-12-31",
+    "source": "auto"
+  },
+  {
     "id": "legal-consultant",
     "title_en": "Legal Consultant",
     "title_as": "আইনী পৰামৰ্শদাতা",
@@ -642,6 +771,49 @@
     "official_apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeKyBCClnCbSVJ6kUImbc_OkKj0nrjbdNJfTftEhAKQfVSqhA/formResponse",
     "official_pdf_url": "https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf",
     "posted_at": "2026-12-27",
+    "source": "auto"
+  },
+  {
+    "id": "senior-analyst-officer-grade",
+    "title_en": "Senior Analyst (Officer, Grade)",
+    "title_as": "চিনিয়ৰ এনালিষ্ট (অফিচাৰ, গ্ৰেড)",
+    "organization": "National Bank for Financing Infrastructure and Development (NaBFID)",
+    "category": "Central / PSU",
+    "vacancies": "19 Posts",
+    "location": "All India (Exam centre: Guwahati)",
+    "qualification_level": "Post Graduate",
+    "qualification_text_en": "Post Graduate degree/diploma in Management, Finance, Commerce, Law or IT (or CA/CMA/CFA) with minimum 4 years of relevant experience in the financial sector.",
+    "qualification_text_as": "বিত্তীয় খণ্ডত ন্যূনতম ৪ বছৰৰ প্ৰাসংগিক অভিজ্ঞতাৰ সৈতে মেনেজমেণ্ট, ফাইনেন্স, কমাৰ্চ, আইন বা আইটি বিষয়ত স্নাতকোত্তৰ ডিগ্ৰী/ডিপ্লমা (বা CA/CMA/CFA)।",
+    "remuneration": "Annual fixed compensation approx. ₹27.00 Lakh + variable pay up to 20% + group insurance benefits",
+    "age_limit": "21 – 40 years (relaxation as per govt norms)",
+    "application_fee": "₹800 + taxes (General/EWS/OBC) / ₹100 + taxes (SC/ST/PwBD)",
+    "start_date": "2026-12-31",
+    "last_date": "2027-01-21",
+    "selection_process_en": "Online Examination (Professional Knowledge) + Personal Interview (with GD/Psychometric Test if required); final merit 70% exam + 30% interview",
+    "selection_process_as": "অনলাইন পৰীক্ষা (প্ৰফেচনেল নলেজ) + ব্যক্তিগত সাক্ষাৎকাৰ (প্ৰয়োজন হ'লে GD/ছাইকমেট্ৰিক টেষ্ট); চূড়ান্ত মেৰিট ৭০% পৰীক্ষা + ৩০% সাক্ষাৎকাৰ।",
+    "summary_en": [
+      "NaBFID invites online applications for 19 Senior Analyst (Officer Grade) posts across 8 streams.",
+      "Eligibility: PG degree/diploma or CA/CMA/CFA/LLB with minimum 4 years of relevant financial-sector experience.",
+      "Online registration open from 31 December 2026 to 21 January 2027; exam tentatively in February/March 2027."
+    ],
+    "summary_as": [
+      "NaBFID-এ ৮টা শাখাত ১৯টা চিনিয়ৰ এনালিষ্ট (অফিচাৰ গ্ৰেড) পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে।",
+      "যোগ্যতা: ন্যূনতম ৪ বছৰৰ প্ৰাসংগিক বিত্তীয় অভিজ্ঞতাৰ সৈতে PG ডিগ্ৰী/ডিপ্লমা বা CA/CMA/CFA/LLB।",
+      "অনলাইন পঞ্জীয়ন ৩১ ডিচেম্বৰ ২০২৬ৰ পৰা ২১ জানুৱাৰী ২০২৭লৈ; পৰীক্ষা সম্ভৱতঃ ফেব্ৰুৱাৰী/মাৰ্চ ২০২৭ত।"
+    ],
+    "how_to_apply_en": [
+      "Visit the NaBFID careers portal and complete One-Time Registration.",
+      "Fill the online application form, upload photograph, signature, thumb impression and declaration.",
+      "Pay the application fee online and submit before 21 January 2027."
+    ],
+    "how_to_apply_as": [
+      "NaBFID Careers পৰ্টেলত গৈ One-Time Registration সম্পূৰ্ণ কৰক।",
+      "অনলাইন আবেদন পত্ৰ পূৰণ কৰি ফটো, স্বাক্ষৰ, বুঢ়া আঙুলিৰ ছাপ আৰু ঘোষণাপত্ৰ আপলোড কৰক।",
+      "অনলাইনত আবেদন মাচুল পৰিশোধ কৰি ২১ জানুৱাৰী ২০২৭ৰ আগতে জমা দিয়ক।"
+    ],
+    "official_apply_url": "https://ibpsreg.ibps.in/nabsagnov26/",
+    "official_pdf_url": "https://nabfid.org/page/PAcces/GAkzHAQHAUoSNgcACkI4OwURMAAkGj4HHAoZPyofCTcXFxkbDgZLW1QREiclOyFZDS4mVD43Hl4jFh4JWW1dSEtaVG9CSxMWAw",
+    "posted_at": "2026-12-31",
     "source": "auto"
   },
   {
@@ -699,7 +871,7 @@
     "qualification_text_en": "Eligibility ranges from Class 8 pass for Ayah, Chowkidar and Housekeeper posts to postgraduate degrees for Officer-in-Charge and Manager posts, with most posts requiring graduation and computer proficiency.",
     "qualification_text_as": "অৰ্হতা অষ্টম শ্ৰেণী উত্তীৰ্ণৰ পৰা (আয়া, চৌকিদাৰ, হাউছকিপাৰ) স্নাতকোত্তৰ ডিগ্ৰীলৈকে (অফিচাৰ-ইন-চার্জ, মেনেজাৰ), বেছিভাগ পদৰ বাবে স্নাতক ডিগ্ৰী আৰু কম্পিউটাৰ জ্ঞান প্ৰয়োজন।",
     "remuneration": "₹7,944 – ₹33,100 per month (consolidated, post-wise)",
-    "age_limit": "As per Govt of Assam norms and district advertisements; e.g. 21 – 40 years for South Salmara Mankachar (relaxation 3 yrs OBC/MOBC, 5 yrs SC/ST, 10 yrs PwBD)",
+    "age_limit": "As per Government of Assam norms and district advertisements; 21 – 40 years for South Salmara Mankachar (relaxation: OBC/MOBC 3 yrs, SC/ST 5 yrs, PwBD 10 yrs)",
     "application_fee": "As per notification",
     "start_date": "2026-12-30",
     "last_date": "2027-01-22",
@@ -827,7 +999,7 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Graduation in any discipline from a recognised university, completed on or before 30 November 2026, with ability to read, write and speak the regional language of the state applied for.",
     "qualification_text_as": "স্বীকৃত বিশ্ববিদ্যালয়ৰ পৰা যিকোনো বিষয়ত স্নাতক ডিগ্ৰী, ২০২৬ চনৰ ৩০ নৱেম্বৰৰ ভিতৰত সম্পন্ন হোৱা হ'ব লাগিব, আৰু আবেদন কৰা ৰাজ্যৰ আঞ্চলিক ভাষা পঢ়া, লিখা আৰু কোৱাৰ ক্ষমতা থাকিব লাগিব।",
-    "remuneration": "₹36,290 – ₹1,00,865 (approx. ₹50,000 per month initial emoluments in metro city)",
+    "remuneration": "₹36,290 – ₹1,00,865 (approx. ₹50,000 per month initially in a metro city)",
     "age_limit": "21 – 30 years as on 30 November 2026 (relaxation as per govt norms)",
     "application_fee": "₹1,000 + GST (General/OBC) / ₹250 + GST (SC/ST/PwBD/UIIC employees)",
     "start_date": "2026-12-26",
@@ -902,6 +1074,50 @@
     "official_apply_url": "https://ibpsreg.ibps.in/oiclaoapr26/",
     "official_pdf_url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
     "posted_at": "2026-12-30",
+    "source": "auto"
+  },
+  {
+    "id": "monitoring-evaluation-expert-mis-expert",
+    "title_en": "Monitoring & Evaluation Expert / MIS Expert",
+    "title_as": "মনিটৰিং এণ্ড ইভালুৱেচন এক্সপাৰ্ট / এম আই এছ এক্সপাৰ্ট",
+    "organization": "Assam Health Infrastructure Development & Management Society (AHIDMS)",
+    "category": "Walk-in",
+    "vacancies": "2 Posts",
+    "location": "Guwahati",
+    "qualification_level": "Post Graduate",
+    "qualification_text_en": "Bachelor's or Master's degree in Computer Science/IT or a two-year PG Diploma in Public Health, Statistics or IT, with at least 5 years of post-qualification MIS experience.",
+    "qualification_text_as": "কম্পিউটাৰ চায়েন্স/আই টি ত স্নাতক বা স্নাতকোত্তৰ ডিগ্ৰী অথবা পাব্লিক হেলথ, পৰিসংখ্যা বা আই টি ত দুবছৰীয়া পি জি ডিপ্লমা, লগতে এম আই এছ ক্ষেত্ৰত কমেও ৫ বছৰৰ অভিজ্ঞতা থাকিব লাগিব।",
+    "remuneration": "₹35,000 – ₹50,000 per month (consolidated)",
+    "age_limit": "Not exceeding 40 years as on 1 January 2027",
+    "application_fee": "No application fee",
+    "start_date": "2026-12-31",
+    "last_date": "2027-01-30",
+    "last_date_pending": true,
+    "selection_process_en": "Walk-in Interview",
+    "selection_process_as": "ৱাক-ইন সাক্ষাৎকাৰ",
+    "summary_en": [
+      "AHIDMS invites candidates for 2 contractual posts under the ADB-funded ASTHA Project.",
+      "Posts are Monitoring & Evaluation Expert and MIS Expert, based in Guwahati.",
+      "Walk-in interviews will be held on 19 and 20 January 2027 at 11 AM."
+    ],
+    "summary_as": [
+      "এ ডি বি ৰ ASTHA প্ৰকল্পৰ অধীনত AHIDMS য়ে ২টা চুক্তিভিত্তিক পদৰ বাবে প্ৰাৰ্থী বিচাৰিছে।",
+      "পদ দুটা হ'ল মনিটৰিং এণ্ড ইভালুৱেচন এক্সপাৰ্ট আৰু এম আই এছ এক্সপাৰ্ট, গুৱাহাটীত।",
+      "ৱাক-ইন সাক্ষাৎকাৰ ১৯ আৰু ২০ জানুৱাৰী ২০২৭ তাৰিখে পুৱা ১১ বজাৰ পৰা অনুষ্ঠিত হ'ব।"
+    ],
+    "how_to_apply_en": [
+      "Download the application form from the AHIDMS website and fill it in.",
+      "Attend the walk-in interview on 19 or 20 January 2027 at 11 AM.",
+      "Bring a laptop, original certificates and self-attested copies to the venue."
+    ],
+    "how_to_apply_as": [
+      "AHIDMS ৰ ৱেবছাইটৰ পৰা আবেদন পত্ৰ ডাউনলোড কৰি পূৰণ কৰক।",
+      "১৯ বা ২০ জানুৱাৰী ২০২৭ তাৰিখে পুৱা ১১ বজাত ৱাক-ইন সাক্ষাৎকাৰত উপস্থিত থাকক।",
+      "লেপটপ, মূল প্ৰমাণপত্ৰ আৰু স্ব-প্ৰমাণিত প্ৰতিলিপি লগত লৈ আহক।"
+    ],
+    "official_apply_url": "https://ahidms.assam.gov.in/document-details/recruitment-notification-monitoring-evaluation-expert-and-mis-expert-under-adb-funded-astha-project",
+    "official_pdf_url": "https://ahidms.assam.gov.in/sites/default/files/public_utility/Application%20Form_12.pdf",
+    "posted_at": "2026-12-31",
     "source": "auto"
   },
   {
@@ -1044,9 +1260,9 @@
     "qualification_level": "HSLC (10th)",
     "qualification_text_en": "Candidates must have passed 10th class or hold an ITI / National Apprenticeship Certificate (NAC) granted by NCVT.",
     "qualification_text_as": "প্ৰাৰ্থীসকল দশম শ্ৰেণী উত্তীৰ্ণ বা NCVT প্ৰদান কৰা ITI / ৰাষ্ট্ৰীয় শিক্ষানবিশ প্ৰমাণপত্ৰ (NAC) ধাৰী হ'ব লাগিব।",
-    "remuneration": "Level-1 of 7th CPC Pay Matrix, starting basic pay ₹18,000",
+    "remuneration": "Pay Level-1 of 7th CPC, starting basic pay ₹18,000",
     "age_limit": "18 – 33 years as on 01/01/2027 (relaxation as per govt norms)",
-    "application_fee": "₹500 (Others) / ₹250 (SC/ST/Ex-Serviceman/PwBD/Female/Transgender/Minorities/EBC), with refund after exam",
+    "application_fee": "₹500 (Others) / ₹250 (SC/ST/Ex-Serviceman/PwBD/Female/Transgender/Minorities/EBC), with partial refund after exam",
     "start_date": "2027-01-05",
     "last_date": "2027-02-03",
     "selection_process_en": "Computer Based Test (CBT) + Physical Efficiency Test (PET) + Document Verification + Medical Examination",
