@@ -96,7 +96,7 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Candidates must have a BE/B.Tech, Diploma in Engineering, any three-year graduate degree (B.A/B.Sc/B.Com), or 10th pass with ITI in relevant trades, with minimum 40% for engineering and 35% for non-engineering graduates.",
     "qualification_text_as": "প্ৰাৰ্থীসকলৰ ইঞ্জিনীয়াৰিংত BE/B.Tech, ডিপ্লমা, যিকোনো তিনি বছৰীয়া স্নাতক ডিগ্ৰী (B.A/B.Sc/B.Com), বা প্ৰাসংগিক ট্ৰেডত দশম শ্ৰেণী পাছ কৰি ITI থাকিব লাগিব; ইঞ্জিনীয়াৰিংত ন্যূনতম ৪০% আৰু অ-ইঞ্জিনীয়াৰিং স্নাতকত ৩৫% নম্বৰ থাকিব লাগিব।",
-    "remuneration": "₹14,877 – ₹18,000 per month (stipend)",
+    "remuneration": "₹18,000 (Graduate) / ₹15,000 (Technician & Non-Engineering Graduate) / ₹14,877 (Trade Apprentice) per month stipend",
     "age_limit": "18 – 28 years (relaxation as per Govt. of India norms)",
     "application_fee": "No application fee",
     "start_date": "2026-12-24",
@@ -182,7 +182,7 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Students pursuing Graduation or Post-Graduation with honours in Botany, Zoology or allied Ecology and Wildlife Sciences in colleges and universities of Assam.",
     "qualification_text_as": "অসমৰ মহাবিদ্যালয় আৰু বিশ্ববিদ্যালয়ত উদ্ভিদবিজ্ঞান, প্ৰাণীবিজ্ঞান বা সংশ্লিষ্ট পৰিৱেশ বিজ্ঞান আৰু বন্যপ্ৰাণী বিজ্ঞানত অনাৰ্ছসহ স্নাতক বা স্নাতকোত্তৰ অধ্যয়নৰত শিক্ষাৰ্থীসকলে আবেদন কৰিব পাৰিব।",
-    "remuneration": "₹10,000 per month (fixed stipend, including travelling expenses after completion)",
+    "remuneration": "₹10,000 per month (fixed stipend, including travelling expenses)",
     "age_limit": "18 – 23 years",
     "application_fee": "No application fee",
     "start_date": "2026-12-28",
@@ -225,7 +225,7 @@
     "qualification_level": "Post Graduate",
     "qualification_text_en": "Montessori: Graduate with NTT; History cum Political Science: M.A. in History or Political Science with B.Ed; English: M.A. English with B.Ed.",
     "qualification_text_as": "মণ্টেছৰি: স্নাতক ডিগ্ৰীৰ সৈতে NTT; ইতিহাস সহ ৰাজনীতি বিজ্ঞান: ইতিহাস বা ৰাজনীতি বিজ্ঞানত M.A. আৰু B.Ed; ইংৰাজী: ইংৰাজীত M.A. আৰু B.Ed।",
-    "remuneration": "Based on the experience and skills of the candidate",
+    "remuneration": "Based on experience and skills of the candidate",
     "age_limit": "No age limit",
     "application_fee": "No application fee",
     "start_date": "2026-12-30",
@@ -268,9 +268,9 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Candidates need a Bachelor's degree in any discipline with at least 60% marks (55% for SC/ST/PwBD) or a postgraduate degree/MBA/PGDM with 55% marks, while Specialist, Rajbhasha and Protocol & Security posts require the prescribed discipline-wise qualification.",
     "qualification_text_as": "প্ৰাৰ্থীৰ যিকোনো বিষয়ত স্নাতক ডিগ্ৰীত অন্তত ৬০% নম্বৰ (SC/ST/PwBDৰ বাবে ৫৫%) বা স্নাতকোত্তৰ/MBA/PGDMত ৫৫% নম্বৰ থাকিব লাগিব, আনহাতে বিশেষজ্ঞ, ৰাজভাষা আৰু প্ৰটোকল এণ্ড চিকিউৰিটি পদৰ বাবে নিৰ্ধাৰিত বিষয়ভিত্তিক যোগ্যতা প্ৰয়োজন।",
-    "remuneration": "₹62,500 – ₹1,26,100 (starting basic ₹62,500; initial gross approx. ₹1,33,730)",
-    "age_limit": "RDBS & Rajbhasha: 21 – 30 years; Protocol & Security Service: 25 – 40 years (as on 01-12-2026; relaxation as per govt norms)",
-    "application_fee": "₹850 (General/OBC) / ₹150 intimation charges (SC/ST/PwBD), GST extra",
+    "remuneration": "₹62,500 – ₹1,26,100 (starting basic pay ₹62,500; initial gross approx. ₹1,33,730 per month)",
+    "age_limit": "21 – 30 years for RDBS & Rajbhasha; 25 – 40 years for Protocol & Security Service (as on 01-12-2026; relaxation as per govt norms)",
+    "application_fee": "₹850 (General/OBC) including ₹150 intimation charges; ₹150 intimation charges only for SC/ST/PwBD (fee exempted); GST extra",
     "start_date": "2026-12-23",
     "last_date": "2027-01-11",
     "selection_process_en": "Preliminary Examination + Main Examination + Psychometric Test + Interview (50 marks) for RDBS and Rajbhasha; Online Examination + Psychometric Test + Interview (50 marks) for Protocol & Security Service",
@@ -301,49 +301,6 @@
     "source": "auto"
   },
   {
-    "id": "administrative-officer-scale-i",
-    "title_en": "Administrative Officer (Scale-I)",
-    "title_as": "প্ৰশাসনিক বিষয়া (স্কেল-১)",
-    "organization": "The Oriental Insurance Company Limited (OICL)",
-    "category": "Central / PSU",
-    "vacancies": "596 Posts",
-    "location": "All India",
-    "qualification_level": "Graduate",
-    "qualification_text_en": "Graduate or Postgraduate degree in any discipline (60% for General/OBC/EWS, 55% for SC/ST) for Generalist; specialist posts require B.Com/MBA/CA/CMA, Maths/Statistics/Actuarial, B.E./B.Tech/MCA, Law, or MBBS/BDS as prescribed.",
-    "qualification_text_as": "সাধাৰণ শাখাৰ বাবে যিকোনো বিষয়ত স্নাতক বা স্নাতকোত্তৰ ডিগ্ৰী (সাধাৰণ/OBC/EWS ৬০%, SC/ST ৫৫%); বিশেষজ্ঞ পদৰ বাবে নিৰ্ধাৰিত অনুসৰি B.Com/MBA/CA/CMA, গণিত/পৰিসংখ্যা/এক্টুৱেৰিয়েল, B.E./B.Tech/MCA, আইন বা MBBS/BDS ডিগ্ৰী।",
-    "remuneration": "₹50,925 – ₹96,765 (Basic Pay ₹50,925; approx. gross ₹85,000)",
-    "age_limit": "21 – 30 years (relaxation: SC/ST 5 yrs, OBC 3 yrs, PwBD 10 yrs)",
-    "application_fee": "₹1,000 (General/OBC/EWS) / ₹250 (SC/ST/PwBD)",
-    "start_date": "2026-12-29",
-    "last_date": "2027-01-12",
-    "selection_process_en": "Preliminary Examination (Phase-I) + Main Examination (Phase-II) + Interview",
-    "selection_process_as": "প্ৰাৰম্ভিক পৰীক্ষা (পৰ্যায়-১) + মূল পৰীক্ষা (পৰ্যায়-২) + সাক্ষাৎকাৰ",
-    "summary_en": [
-      "OICL invites online applications for 596 Administrative Officer (Scale-I) posts.",
-      "200 Generalist and 396 Specialist vacancies are open under open-market recruitment.",
-      "Online application starts 29 December 2026 and closes 12 January 2027."
-    ],
-    "summary_as": [
-      "OICL-এ ৫৯৬টা প্ৰশাসনিক বিষয়া (স্কেল-১) পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে।",
-      "মুক্ত বজাৰ নিযুক্তিৰ অধীনত ২০০টা সাধাৰণ আৰু ৩৯৬টা বিশেষজ্ঞ পদ খালী আছে।",
-      "অনলাইন আবেদন ২৯ ডিচেম্বৰ ২০২৬ৰ পৰা আৰম্ভ হৈ ১২ জানুৱাৰী ২০২৭ত বন্ধ হ'ব।"
-    ],
-    "how_to_apply_en": [
-      "Visit the IBPS registration portal and complete One-Time Registration.",
-      "Login, fill the online application form and upload required documents.",
-      "Pay the application fee, submit the form and print the application."
-    ],
-    "how_to_apply_as": [
-      "IBPS পঞ্জীয়ন পৰ্টেলত গৈ One-Time Registration সম্পূৰ্ণ কৰক।",
-      "লগইন কৰি অনলাইন আবেদন পত্ৰ পূৰণ কৰক আৰু প্ৰয়োজনীয় নথিপত্ৰ আপলোড কৰক।",
-      "আবেদন মাচুল পৰিশোধ কৰি ফৰ্ম জমা দিয়ক আৰু আবেদনৰ প্ৰিন্ট আউট লওক।"
-    ],
-    "official_apply_url": "https://ibpsreg.ibps.in/oiclaoapr26/",
-    "official_pdf_url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
-    "posted_at": "2026-12-29",
-    "source": "auto"
-  },
-  {
     "id": "deputy-registrar-office-assistant-electrician-cum-mts",
     "title_en": "Deputy Registrar, Office Assistant, Electrician-cum-MTS & Assistant Professor",
     "title_as": "উপ-ৰেজিষ্ট্ৰাৰ, কাৰ্যালয় সহায়ক, ইলেকট্ৰিচিয়ান-কাম-MTS আৰু সহকাৰী অধ্যাপক",
@@ -354,9 +311,9 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Candidates must have Graduate/Post Graduate or HSLC with ITI qualification depending on the post applied for.",
     "qualification_text_as": "প্ৰাৰ্থীয়ে আবেদন কৰা পদ অনুসৰি স্নাতক/স্নাতকোত্তৰ বা HSLCৰ সৈতে ITI যোগ্যতা থাকিব লাগিব।",
-    "remuneration": "As per MSSV Pay Matrix and Service Conditions (Electrician-cum-MTS: consolidated monthly remuneration as per University norms)",
-    "age_limit": "18 – 45 years (Office Assistant) / 18 – 50 years (Deputy Registrar) / As per Govt. norms (other posts)",
-    "application_fee": "₹1,000 (Deputy Registrar/Assistant Professor) / ₹500 (Office Assistant/Electrician)",
+    "remuneration": "As per MSSV Pay Matrix and Service Conditions / Consolidated as per University norms",
+    "age_limit": "18 – 45/50 years (relaxation as per University/Government rules)",
+    "application_fee": "₹500 (Office Assistant/Electrician) / ₹1000 (Deputy Registrar/Assistant Professor)",
     "start_date": "2026-12-26",
     "last_date": "2027-01-13",
     "selection_process_en": "Screening of applications followed by interview/written test as decided by the university.",
@@ -553,7 +510,50 @@
       "আবেদন পত্ৰ পূৰণ কৰি প্ৰয়োজনীয় স্ব-প্ৰমাণিত নথি সংলগ্ন কৰক।",
       "পূৰ্ণ আবেদন ১৮.০১.২০২৭ তাৰিখৰ ভিতৰত ডিচি বঙাইগাঁও কাৰ্যালয়ত অফলাইনত জমা দিয়ক।"
     ],
-    "official_apply_url": "https://bongaigaon.assam.gov.in/",
+    "official_apply_url": "https://bongaigaon.assam.gov.in/sites/default/files/public_utility/x3715/bongaigaon/assets/2026/12/v2-bg6n2w/New%20Doc%2012-29-2026%2016.00-compressed.pdf",
+    "official_pdf_url": "https://scps.assam.gov.in/ShowDoc?path=/CMS/NoticeBoard/NoticeBoard_34.pdf",
+    "posted_at": "2026-12-30",
+    "source": "auto"
+  },
+  {
+    "id": "assistant-chowkidar-nurse-cook-and-other-posts-mission",
+    "title_en": "Assistant, Chowkidar, Nurse, Cook and Other Posts (Mission Vatsalya)",
+    "title_as": "সহায়ক, চৌকিদাৰ, নাৰ্ছ, ৰান্ধনী আৰু অন্যান্য পদ (মিছন বাত্সল্য)",
+    "organization": "District Commissioner, Bongaigaon (DCPU & Child Care Institutions, Women & Child Development Dept.)",
+    "category": "Assam Govt",
+    "vacancies": "28 Posts",
+    "location": "Bongaigaon",
+    "qualification_level": "Graduate",
+    "qualification_text_en": "Posts require qualifications ranging from 8th pass to Post Graduate, including Graduate, 12th pass with computer diploma, ANM/GNM, B.Com and Diploma in Special Education, depending on the post.",
+    "qualification_text_as": "পদ অনুসৰি অষ্টম শ্ৰেণী পাছৰ পৰা স্নাতকোত্তৰ পৰ্যন্ত যোগ্যতা প্ৰয়োজন, যেনে স্নাতক, কম্পিউটাৰ ডিপ্লমাসহ দ্বাদশ শ্ৰেণী, ANM/GNM, B.Com আৰু বিশেষ শিক্ষাৰ ডিপ্লমা।",
+    "remuneration": "As per notification (contractual, 11 months, renewable)",
+    "age_limit": "As per Assam Govt norms",
+    "application_fee": "No application fee",
+    "start_date": "2026-12-30",
+    "last_date": "2027-01-18",
+    "selection_process_en": "Scrutiny of applications followed by interview/selection as per Mission Vatsalya norms",
+    "selection_process_as": "আবেদনসমূহৰ পৰীক্ষণ আৰু মিছন বাত্সল্যৰ নিয়ম অনুসৰি সাক্ষাৎকাৰ/নিৰ্বাচন",
+    "summary_en": [
+      "District Commissioner, Bongaigaon invites applications for 28 posts under Mission Vatsalya.",
+      "Posts include Social Worker, Assistant cum DEO, Nurse, Counsellor, Cook, Chowkidar and others.",
+      "Engagement is purely contractual for 11 months, renewable based on performance."
+    ],
+    "summary_as": [
+      "বঙাইগাঁও জিলা আয়ুক্তই মিছন বাত্সল্যৰ অধীনত ২৮টা পদৰ বাবে আবেদন আহ্বান কৰিছে।",
+      "পদসমূহৰ ভিতৰত সমাজকৰ্মী, সহায়ক কাম DEO, নাৰ্ছ, পৰামৰ্শদাতা, ৰান্ধনী, চৌকিদাৰ আদি আছে।",
+      "নিযুক্তি সম্পূৰ্ণৰূপে চুক্তিভিত্তিক, ১১ মাহৰ বাবে, কৰ্মদক্ষতাৰ ভিত্তিত নৱীকৰণযোগ্য।"
+    ],
+    "how_to_apply_en": [
+      "Download the prescribed application form from the SCPS Assam website (scps.assam.gov.in).",
+      "Fill in all particulars and attach self-attested copies of relevant documents and a passport photo.",
+      "Send the completed form to the District Child Protection Unit, Bongaigaon by 18 January 2027."
+    ],
+    "how_to_apply_as": [
+      "SCPS অসমৰ ৱেবছাইট (scps.assam.gov.in) ৰ পৰা নিৰ্ধাৰিত আবেদন পত্ৰ ডাউনলোড কৰক।",
+      "সকলো তথ্য পূৰণ কৰি প্ৰাসঙ্গিক নথিপথৰ স্ব-প্ৰমাণিত প্ৰতিলিপি আৰু পাছপৰ্ট ছবি সংলগ্ন কৰক।",
+      "পূৰণ কৰা আবেদন পত্ৰ ১৮ জানুৱাৰী ২০২৭ৰ ভিতৰত জিলা শিশু সুৰক্ষা ইউনিট, বঙাইগাঁওলৈ প্ৰেৰণ কৰক।"
+    ],
+    "official_apply_url": "https://scps.assam.gov.in/ShowDoc?path=/CMS/NoticeBoard/NoticeBoard_34.pdf",
     "official_pdf_url": "https://bongaigaon.assam.gov.in/sites/default/files/public_utility/x3715/bongaigaon/assets/2026/12/v2-bg6n2w/New%20Doc%2012-29-2026%2016.00-compressed.pdf",
     "posted_at": "2026-12-30",
     "source": "auto"
@@ -656,8 +656,8 @@
     "qualification_text_en": "Eligibility ranges from Class 8 pass for Ayah, Chowkidar and Housekeeper posts to postgraduate degrees for Officer-in-Charge and Manager posts, with most posts requiring graduation and computer proficiency.",
     "qualification_text_as": "অৰ্হতা অষ্টম শ্ৰেণী উত্তীৰ্ণৰ পৰা (আয়া, চৌকিদাৰ, হাউছকিপাৰ) স্নাতকোত্তৰ ডিগ্ৰীলৈকে (অফিচাৰ-ইন-চার্জ, মেনেজাৰ), বেছিভাগ পদৰ বাবে স্নাতক ডিগ্ৰী আৰু কম্পিউটাৰ জ্ঞান প্ৰয়োজন।",
     "remuneration": "₹7,944 – ₹33,100 per month (consolidated, post-wise)",
-    "age_limit": "As per Govt of Assam norms and district advertisements (e.g. 21 – 40 years for South Salmara Mankachar; relaxation 3 yrs OBC/MOBC, 5 yrs SC/ST, 10 yrs PwBD)",
-    "application_fee": "No application fee",
+    "age_limit": "As per Govt of Assam norms; 21 – 40 years for South Salmara Mankachar (relaxation: OBC/MOBC 3 yrs, SC/ST 5 yrs, PwBD 10 yrs)",
+    "application_fee": "As per notification",
     "start_date": "2026-12-30",
     "last_date": "2027-01-22",
     "selection_process_en": "Merit list based on qualifying examination marks + Computer Proficiency Test (20 marks, where prescribed) + Document Verification + Police Verification",
@@ -862,6 +862,49 @@
     "source": "auto"
   },
   {
+    "id": "administrative-officer-scale-i",
+    "title_en": "Administrative Officer (Scale-I)",
+    "title_as": "প্ৰশাসনিক বিষয়া (স্কেল-১)",
+    "organization": "The Oriental Insurance Company Limited (OICL)",
+    "category": "Central / PSU",
+    "vacancies": "596 Posts",
+    "location": "All India",
+    "qualification_level": "Graduate",
+    "qualification_text_en": "Graduate or Postgraduate degree in any discipline (60% for General/OBC/EWS, 55% for SC/ST) for Generalist; specialist posts require B.Com/MBA/CA/CMA, Maths/Statistics/Actuarial, B.E./B.Tech/MCA, Law, or MBBS/BDS as prescribed.",
+    "qualification_text_as": "সাধাৰণ শাখাৰ বাবে যিকোনো বিষয়ত স্নাতক বা স্নাতকোত্তৰ ডিগ্ৰী (সাধাৰণ/OBC/EWS ৬০%, SC/ST ৫৫%); বিশেষজ্ঞ পদৰ বাবে নিৰ্ধাৰিত অনুসৰি B.Com/MBA/CA/CMA, গণিত/পৰিসংখ্যা/এক্টুৱেৰিয়েল, B.E./B.Tech/MCA, আইন বা MBBS/BDS ডিগ্ৰী।",
+    "remuneration": "₹82,485 – ₹1,56,745 (approx. ₹1,17,000 per month in metro centres)",
+    "age_limit": "21 – 30 years as on 30 November 2026 (relaxation as per govt norms, max 45 years)",
+    "application_fee": "₹1,000 (General/OBC/EWS) / ₹250 (SC/ST/PwBD)",
+    "start_date": "2026-12-29",
+    "last_date": "2027-01-30",
+    "selection_process_en": "Preliminary Examination (Phase-I) + Main Examination (Phase-II) + Interview",
+    "selection_process_as": "প্ৰাৰম্ভিক পৰীক্ষা (পৰ্যায়-১) + মূল পৰীক্ষা (পৰ্যায়-২) + সাক্ষাৎকাৰ",
+    "summary_en": [
+      "OICL invites online applications for 596 Administrative Officer (Scale-I) posts.",
+      "200 Generalist and 396 Specialist vacancies are open under open-market recruitment.",
+      "Online application starts 29 December 2026 and closes 12 January 2027."
+    ],
+    "summary_as": [
+      "OICL-এ ৫৯৬টা প্ৰশাসনিক বিষয়া (স্কেল-১) পদৰ বাবে অনলাইন আবেদন আহ্বান কৰিছে।",
+      "মুক্ত বজাৰ নিযুক্তিৰ অধীনত ২০০টা সাধাৰণ আৰু ৩৯৬টা বিশেষজ্ঞ পদ খালী আছে।",
+      "অনলাইন আবেদন ২৯ ডিচেম্বৰ ২০২৬ৰ পৰা আৰম্ভ হৈ ১২ জানুৱাৰী ২০২৭ত বন্ধ হ'ব।"
+    ],
+    "how_to_apply_en": [
+      "Visit the IBPS registration portal and complete One-Time Registration.",
+      "Login, fill the online application form and upload required documents.",
+      "Pay the application fee, submit the form and print the application."
+    ],
+    "how_to_apply_as": [
+      "IBPS পঞ্জীয়ন পৰ্টেলত গৈ One-Time Registration সম্পূৰ্ণ কৰক।",
+      "লগইন কৰি অনলাইন আবেদন পত্ৰ পূৰণ কৰক আৰু প্ৰয়োজনীয় নথিপত্ৰ আপলোড কৰক।",
+      "আবেদন মাচুল পৰিশোধ কৰি ফৰ্ম জমা দিয়ক আৰু আবেদনৰ প্ৰিন্ট আউট লওক।"
+    ],
+    "official_apply_url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+    "official_pdf_url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
+    "posted_at": "2026-12-29",
+    "source": "auto"
+  },
+  {
     "id": "peon-and-chowkidar",
     "title_en": "Peon and Chowkidar",
     "title_as": "পিয়ন আৰু চৌকিদাৰ",
@@ -915,8 +958,8 @@
     "qualification_level": "Graduate",
     "qualification_text_en": "Ad Sales Executive: MBA/BBA or graduate with at least 1 year experience (freshers may apply); Video Editor: graduate with experience in Adobe Premiere Pro and FCP.",
     "qualification_text_as": "বিজ্ঞাপন বিক্ৰী কাৰ্যবাহী: MBA/BBA বা স্নাতক, ন্যূনতম ১ বছৰৰ অভিজ্ঞতা (নতুনসকলেও আবেদন কৰিব পাৰে); ভিডিঅ' এডিটৰ: স্নাতক, Adobe Premiere Pro আৰু FCP ৰ অভিজ্ঞতা থকা।",
-    "remuneration": "As per industry standards",
-    "age_limit": "23 years onwards (Ad Sales Executive) / 24 years onwards (Video Editor)",
+    "remuneration": "As per notification",
+    "age_limit": "23 – 24 years",
     "application_fee": "No application fee",
     "start_date": "2026-12-30",
     "last_date": "2027-01-31",
@@ -958,7 +1001,7 @@
     "qualification_level": "HSLC (10th)",
     "qualification_text_en": "Candidates must have passed Class 10 or hold an ITI/NAC certificate from NCVT in any trade.",
     "qualification_text_as": "প্ৰাৰ্থীসকলে দশম শ্ৰেণী পাছ কৰা অথবা NCVT ৰ পৰা যিকোনো ট্ৰেডত ITI/NAC প্ৰমাণপত্ৰ থকা হ'ব লাগিব।",
-    "remuneration": "Level 1 Pay Matrix ₹18,000 basic; estimated gross ₹32,607 – ₹36,941",
+    "remuneration": "₹18,000 basic pay (Level 1, 7th CPC) – estimated gross ₹32,607 – ₹36,941",
     "age_limit": "18 – 33 years as on 01.01.2027 (relaxation as per govt norms)",
     "application_fee": "₹500 (General/OBC/EWS) / ₹250 (SC/ST/Female/PwBD/Ex-Servicemen)",
     "start_date": "2027-01-05",
