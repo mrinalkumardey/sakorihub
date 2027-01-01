@@ -5,7 +5,8 @@ import { getJobSlug } from "@/lib/slug";
 import { isJobActive, todayIso } from "@/types/job";
 
 /**
- * `/sitemap.xml` — the four static pages plus one entry per listing.
+ * `/sitemap.xml` — the static pages (including the CMAAA 3.0 guide) plus one
+ * entry per listing.
  *
  * Closed openings stay in the sitemap so their pages remain discoverable and
  * keep their rankings; they just get a lower priority and `never` change rate.
@@ -20,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "daily",
       priority: 1,
+    },
+    {
+      url: `${SITE_URL}/cmaaa-3-0`,
+      lastModified: new Date(),
+      changeFrequency: "daily",
+      priority: 0.9,
     },
     {
       url: `${SITE_URL}/about`,

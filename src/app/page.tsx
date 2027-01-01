@@ -8,7 +8,16 @@ import {
   useState,
 } from "react";
 import { AnimatePresence, MotionConfig, motion } from "framer-motion";
-import { Archive, Bookmark, ChevronDown, RotateCcw, SearchX } from "lucide-react";
+import Link from "next/link";
+import {
+  Archive,
+  Bookmark,
+  ChevronDown,
+  RotateCcw,
+  SearchX,
+  Sparkles,
+  X,
+} from "lucide-react";
 import jobsData from "../../data/jobs.json";
 import FilterBar from "@/components/FilterBar";
 import Footer from "@/components/Footer";
@@ -238,6 +247,8 @@ export default function Home() {
         <Navbar lang={lang} onLangChange={setLang} />
 
         <main className="flex-1">
+          <CmaaaBanner lang={lang} />
+
           <Hero
             lang={lang}
             query={query}
@@ -343,6 +354,49 @@ export default function Home() {
         />
       </div>
     </MotionConfig>
+  );
+}
+
+/**
+ * Slim, dismissible highlight strip for the CMAAA 3.0 guide at the top of the
+ * homepage. Single line on desktop, wraps gracefully on small screens.
+ */
+function CmaaaBanner({ lang }: { lang: Lang }) {
+  const [visible, setVisible] = useState(true);
+  if (!visible) return null;
+
+  return (
+    <div className="border-b border-emerald-100 bg-emerald-50/80">
+      <div className="mx-auto flex w-full max-w-6xl items-center gap-2 px-4 py-2 sm:px-6">
+        <Link
+          href="/cmaaa-3-0"
+          className="group flex min-w-0 flex-1 items-center justify-center gap-1.5 text-center text-[11.5px] font-semibold leading-snug text-brand transition-colors duration-200 hover:text-emerald-800 sm:text-[12.5px]"
+        >
+          <Sparkles
+            size={13}
+            aria-hidden
+            className="hidden shrink-0 sm:block"
+          />
+          <span>
+            {lang === "as"
+              ? "CMAAA 3.0 আৰম্ভ — যোগ্যতা পৰীক্ষা, নথিপত্ৰ আৰু আবেদন গাইড →"
+              : "CMAAA 3.0 Launched — Eligibility Checker, Docs & Apply Guide →"}
+          </span>
+        </Link>
+        <button
+          type="button"
+          onClick={() => setVisible(false)}
+          aria-label={
+            lang === "as"
+              ? "CMAAA 3.0 বেণাৰ বন্ধ কৰক"
+              : "Dismiss CMAAA 3.0 banner"
+          }
+          className="grid h-6 w-6 shrink-0 place-items-center rounded-full text-brand/70 transition-colors duration-200 hover:bg-emerald-100 hover:text-brand"
+        >
+          <X size={13} strokeWidth={2.6} aria-hidden />
+        </button>
+      </div>
+    </div>
   );
 }
 
